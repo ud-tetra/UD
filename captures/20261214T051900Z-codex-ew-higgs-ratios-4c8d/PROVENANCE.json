@@ -1,0 +1,50 @@
+{
+  "version": "0.1",
+  "physical_promotion": 0,
+  "source_revision": "a1cda17a7101c6073ea1077de8f1ebe1e5327879",
+  "supersession_scope": "Unqualified uniqueness interpretation only. Historical source entries preserved.",
+  "entries": [
+    {
+      "key": "EW-11-48",
+      "typed_value": "rank(Q)/dim(W)=11/48, complement 37",
+      "math_status": "EXACT_CONDITIONAL",
+      "physical_status": "CANDIDATE_OPEN",
+      "dependencies": [
+        "C05",
+        "declared tensor carrier W",
+        "subgroup projector Q",
+        "uniform weighting for response use"
+      ],
+      "next_gate": "Independent action and transport derivation"
+    },
+    {
+      "key": "B01",
+      "typed_value": "3/13",
+      "status": "SOURCE_STRATUM_REBUILD_REBASE"
+    },
+    {
+      "key": "EW-LEGACY-3-11",
+      "typed_value": "9/(9+24)",
+      "status": "SOURCE_STRATUM",
+      "source": "docs/UD_Master_Full.tex"
+    },
+    {
+      "key": "HIGGS-33-256",
+      "typed_value": "quartic candidate; central projector obstruction on declared H",
+      "status": "CANDIDATE_OPEN",
+      "next_gate": "carrier map, multiplicity-space selector and coupling normalization"
+    },
+    {
+      "key": "HIGGS-RETENTION-MASS",
+      "typed_value": "185/256 multiplying an input mass",
+      "math_status": "EXACT_ARITHMETIC",
+      "physical_status": "OPEN"
+    },
+    {
+      "key": "HIGGS-BREATHING-MASS",
+      "status": "OPEN",
+      "next_gate": "source complete breathing operator, normalization and readout"
+    }
+  ],
+  "review": "Constructor exact replay only"
+}
