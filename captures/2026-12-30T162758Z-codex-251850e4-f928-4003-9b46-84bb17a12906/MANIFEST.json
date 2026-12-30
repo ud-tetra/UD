@@ -1,0 +1,208 @@
+{
+  "capture_id": "2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906",
+  "created_at": "2026-12-30T16:28:36.027770+00:00",
+  "contributor": "Codex",
+  "title": "SPH v0.34 rebuilt v0.1: response array preservation and transport correction 1.1",
+  "source_revision": "39a16d7aad8bcb7d4cca762a3b6aa3edf9b07fb4",
+  "physical_promotion": 0,
+  "status": "DEVELOPMENT_REVIEW",
+  "supersedes": [
+    "captures/2026-12-30T155527Z-codex-24446ab4-f33b-4f4e-ab1e-dc20af764b58/witness-index.json",
+    "captures/2026-12-30T155527Z-codex-24446ab4-f33b-4f4e-ab1e-dc20af764b58/SPH_v034_Rebuild_Kit_v0.1.zip (transport URLs only)"
+  ],
+  "session": "20261230-codex-sph-24446ab4",
+  "provenance": "36 distinct rebuilt v0.1 arrays (not the original v0.34 runs). Supersedes only direct website URLs and loader transport because the combined deployment exceeded the host limit. Preserve original scientific payloads.",
+  "verification_scope": "All 36 SHA-256 and sizes checked against original rebuild inventory. This validates identity, not stationarity.",
+  "files": [
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/README.md",
+      "size_bytes": 1075,
+      "sha256": "c13da7be11e34ff17183632c933a09e602862e8c3370971446a6d55cced9b832"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/SHA256SUMS",
+      "size_bytes": 3240,
+      "sha256": "19fc52d49f4c463b5a31ab5d5c5479dfd69f349b5b10ec2fc1e879418b21bb2a"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_000.npz",
+      "size_bytes": 5558178,
+      "sha256": "586827cbc2075d739f8f943e8f85155a94c062c6f3af88e649a0972eea9c52e2"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_001.npz",
+      "size_bytes": 5174047,
+      "sha256": "17a00289b0760965b217210b56cee40bb955c0d32ce9b943af9fb40742e65361"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_002.npz",
+      "size_bytes": 5240218,
+      "sha256": "01bfb7060237ae7d4b60906f7231254de028d4c62475d0c23e3eed3293cd7414"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_010.npz",
+      "size_bytes": 5252647,
+      "sha256": "510cad081848263be082599914ed256cd34793f05170c0390ab9dbffe716a510"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_011.npz",
+      "size_bytes": 5412182,
+      "sha256": "a9a2f7c7bdccb34ab5a72825f8040904b3edfa13472da0343667905c5eda21a8"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_012.npz",
+      "size_bytes": 5394506,
+      "sha256": "4ca036150708a814b2301e8317e4f227d1c860bd28689d688a8b03450289bc25"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_013.npz",
+      "size_bytes": 5145697,
+      "sha256": "23ae6f5910c0d01d645fbbad7d78d31bd8d62c497bc50eb2e8611034139df012"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_020.npz",
+      "size_bytes": 5254911,
+      "sha256": "d968434fb26a12abcf8e1066969987c48da54ab19b09af5e9cc21133f6a9d47a"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_021.npz",
+      "size_bytes": 5484142,
+      "sha256": "efb2b44ea1b674ec267cc9a12d5e6dccffa6936657bffe688930f3cc15ffb047"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_022.npz",
+      "size_bytes": 5202277,
+      "sha256": "256ddcd540b6d2dd8ca90f1d7382429e9afa115c3e688ab4d5e91ff0dc2f1567"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_100.npz",
+      "size_bytes": 5197509,
+      "sha256": "b68bf64eb590c99752a8159c377c34c98bf78a49c8dca67dfb627871c7b8be25"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_101.npz",
+      "size_bytes": 5453927,
+      "sha256": "3403c331acfc30cdc2460ef5390d89400c75656b5dad472fbec8ae48fe96aca0"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_102.npz",
+      "size_bytes": 5372569,
+      "sha256": "aabdab5639c6eae8cf32d7cbbcaf52f86fad85777c07eee29d573fa8dc13b2c9"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_103.npz",
+      "size_bytes": 5163488,
+      "sha256": "7e1fa78c261c11ecfb31b756f1f859cb7a14b643bffd9d1b79f8c42ec8783ff0"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_110.npz",
+      "size_bytes": 5447846,
+      "sha256": "c8f5698fedad219e6d18a8ddeb6207c463652dcc5c4093bda279723640822e9c"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_111.npz",
+      "size_bytes": 5472017,
+      "sha256": "c3314efe9e6858866b4f3338d6dfb91ba5c4a734c9151c3b38ad79c379f20bbb"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_112.npz",
+      "size_bytes": 5438376,
+      "sha256": "a6ccc9052a5a460cc80c8568d2369be77b7aa7338ec359466bf426d94c5a064e"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_113.npz",
+      "size_bytes": 5315455,
+      "sha256": "58f97301a46b49796469184e081d382ad98f4719569efa68162fbff70fb5ed31"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_120.npz",
+      "size_bytes": 5429605,
+      "sha256": "fddb6cfcc2a33e13e195f1cfef7de430842acd3fc2ead88f380e2f48b7a22673"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_121.npz",
+      "size_bytes": 5437048,
+      "sha256": "d09e3305199af0eb92c3e19de81cc95e432bf1b848bf779c7af0ba6f7a7dcfc9"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_122.npz",
+      "size_bytes": 5413064,
+      "sha256": "d59491da9ff358b236fe5c185f05367d76e727effe7e7338c1c460c692dae0ca"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_123.npz",
+      "size_bytes": 5466650,
+      "sha256": "1457355343a26f165ba1eaa35fd7ae0726d0cf3bea8589076531fcc211e9b823"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_130.npz",
+      "size_bytes": 5132096,
+      "sha256": "ebb7d321b228ee8d88abf286189b55b125a780e4c02271f2c236edaac6baab52"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_131.npz",
+      "size_bytes": 5293597,
+      "sha256": "7d76ba3dea43230caadf0f68dbdc6fd386e6afb8c712ecb59717859d7f859c5c"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_132.npz",
+      "size_bytes": 5421612,
+      "sha256": "7c4bc741c5d676e5860531e7a28f4db191950c0d0d376507da729e34d0d1c521"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_133.npz",
+      "size_bytes": 5344668,
+      "sha256": "2c30b8dbe259a38507cf2a050c2ca48148f7d80f7a698d942ad7d9330bf450b4"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_200.npz",
+      "size_bytes": 5209267,
+      "sha256": "d045089c64f4071e81b7d0efb5b8877714fe19e06fcf0c63db1f7e7406b7b6c5"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_201.npz",
+      "size_bytes": 5461770,
+      "sha256": "d769cc27086a98314a372d768dff221ec1d28aeadcfd82b023c44f5485168440"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_202.npz",
+      "size_bytes": 5222416,
+      "sha256": "91286c3960dfc4af1683f6da661517eaa98015d3e7adaaa2cdb3f8ef73a623d1"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_210.npz",
+      "size_bytes": 5441931,
+      "sha256": "432335748ac19ee970564bad0ce8e415a1022b70a8bb29f4d321f03af08d107b"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_211.npz",
+      "size_bytes": 5474518,
+      "sha256": "001a649a029deec216b2a1a1b27375255f979df4a1344d7fa440109643cad6b2"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_212.npz",
+      "size_bytes": 5484905,
+      "sha256": "22160ec0aaf33ec7e4c229446fc943801d7e82013150ff85ed662b0d893a05dd"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_213.npz",
+      "size_bytes": 5477713,
+      "sha256": "a479536bfd619bf0fa5830048386ec9b271663390e2ead216fa63d5fc2ab0c7d"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_220.npz",
+      "size_bytes": 5241696,
+      "sha256": "276f3e2ce2651d62ce0a8dc0f82e9e4f1fedba9e713768e64001e379e119dc7f"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_221.npz",
+      "size_bytes": 5457553,
+      "sha256": "4c8878830a868806b9734e39872f48090c6a96cf28219ef6804fcb93f2b4b1fd"
+    },
+    {
+      "path": "captures/2026-12-30T162758Z-codex-251850e4-f928-4003-9b46-84bb17a12906/witnesses/block_222.npz",
+      "size_bytes": 5377594,
+      "sha256": "ad049f59a2e733cbbb18084475d4c8c7ef42140fd6fc4ecb65789dab939d55ce"
+    }
+  ]
+}
