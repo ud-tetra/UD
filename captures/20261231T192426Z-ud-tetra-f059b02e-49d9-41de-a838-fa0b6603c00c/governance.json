@@ -1,0 +1,39 @@
+{
+  "revision_kind": "Pinned development heads, reviewed read-only. Status at source inspection.",
+  "rule": "UD-INT-001 v1.1, sections 1 through 7. Physical Promotion = 0",
+  "project": "UD computational modeling. Applies to all proofs and reporting in this release.",
+  "scope": "Signed integers, unreduced rational pairs and positive Hermitian roots for a finite graph. Auxiliary binary64 search, independent exact sign checks.",
+  "exception": "Pinned inverse canonicalized internally to compute adjugates. Multiply by the original determinant and check the matrix identity before use.",
+  "sources": [
+    {
+      "repo": "ud-tetra/UD",
+      "pull_request": 632,
+      "base": "967e6d66989dd5d8c36e8844c2a5b84fc14b0164",
+      "revision": "82185d5124fb8cca1101e38a6a1b45b8df4e4ecc",
+      "boot": "BOOTLOADER.md",
+      "digests": {
+        "docs/governance/UD_Integer_and_Fraction_Provenance_v1.1.md": "ba068703f29c2ccd77ec729f0afe82ad7842e9367a3f261e56f28dac552a04c7",
+        "templates/integer_provenance_v1.1.json": "07fca90b79e65a81868cd48ba1ffb04dd73831da32276d5049684fd3aeb6e45d",
+        "scripts/ud_integer_provenance.py": "ed0f322bd43005cb9fb146607be9673388a098437dae37149a0fe322f1e26a4e",
+        "tests/test_ud_integer_provenance.py": "993e0ea6ee12d5d83f6bfbe9660017b97baba26dd9d784c8b036af2700a68dbc"
+      },
+      "worked_output_sha256": "fd9c533b8e7aefc8505ec8c9d49bed2783b619e781906d4d373dcbc051f2439c",
+      "controls_passed": 16
+    },
+    {
+      "repo": "ud-tetra/UD-Physics",
+      "pull_request": 498,
+      "base": "80525f1296a15f4a87f0efecc491679deec39b9b",
+      "revision": "404df2ce39bda8bfda2b46190c4c336a82834c8f",
+      "boot": "BOOTLOADER_v1.2.md",
+      "digests": {
+        "docs/governance/UD_Integer_and_Fraction_Provenance_v1.1.md": "ba068703f29c2ccd77ec729f0afe82ad7842e9367a3f261e56f28dac552a04c7",
+        "templates/integer_provenance_v1.1.json": "07fca90b79e65a81868cd48ba1ffb04dd73831da32276d5049684fd3aeb6e45d",
+        "scripts/ud_integer_provenance.py": "ed0f322bd43005cb9fb146607be9673388a098437dae37149a0fe322f1e26a4e",
+        "tests/test_ud_integer_provenance.py": "993e0ea6ee12d5d83f6bfbe9660017b97baba26dd9d784c8b036af2700a68dbc"
+      },
+      "worked_output_sha256": "fd9c533b8e7aefc8505ec8c9d49bed2783b619e781906d4d373dcbc051f2439c",
+      "controls_passed": 16
+    }
+  ]
+}

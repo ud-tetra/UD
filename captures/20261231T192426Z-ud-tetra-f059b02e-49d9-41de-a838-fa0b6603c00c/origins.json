@@ -1,0 +1,706 @@
+{
+  "rule": "UD-INT-001 v1.1",
+  "scope": "Binding comparisons v0.1. Counts under the tetrahedral chain construction. Protocol controls do not select a law. No physical units.",
+  "nodes": [
+    {
+      "id": "tetra",
+      "meaning": "First tetrahedron",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Nonempty subsets of its four vertices",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "15",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "added",
+      "meaning": "Sites added by each extension",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Subsets containing the fresh vertex",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "8",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "extensions",
+      "meaning": "Extensions",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Three-cell window after the first tetrahedron",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "2",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "new_sites",
+      "meaning": "new sites",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Each extension adds disjoint new sites",
+      "op": "multiply",
+      "args": [
+        "extensions",
+        "added"
+      ],
+      "raw": [
+        "16",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "window_sites",
+      "meaning": "window sites",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Initial sites plus extensions",
+      "op": "add",
+      "args": [
+        "tetra",
+        "new_sites"
+      ],
+      "raw": [
+        "31",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "signs",
+      "meaning": "Charge species",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Positive and negative species",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "2",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "windows",
+      "meaning": "Windows",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Two ends of the chain",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "2",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "subsets0",
+      "meaning": "Interface subsets",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Minimum label 3 leaves 2 optional labels",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "4",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "choices0",
+      "meaning": "External vertices",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "New labels from 6 through minimum plus three",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "1",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "exit0",
+      "meaning": "exit0",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Every allowed addition to each subset",
+      "op": "multiply",
+      "args": [
+        "subsets0",
+        "choices0"
+      ],
+      "raw": [
+        "4",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "subsets1",
+      "meaning": "Interface subsets",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Minimum label 4 leaves 1 optional labels",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "2",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "choices1",
+      "meaning": "External vertices",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "New labels from 6 through minimum plus three",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "2",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "exit1",
+      "meaning": "exit1",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Every allowed addition to each subset",
+      "op": "multiply",
+      "args": [
+        "subsets1",
+        "choices1"
+      ],
+      "raw": [
+        "4",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "subsets2",
+      "meaning": "Interface subsets",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Minimum label 5 leaves 0 optional labels",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "1",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "choices2",
+      "meaning": "External vertices",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "New labels from 6 through minimum plus three",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "3",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "exit2",
+      "meaning": "exit2",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Every allowed addition to each subset",
+      "op": "multiply",
+      "args": [
+        "subsets2",
+        "choices2"
+      ],
+      "raw": [
+        "3",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "exit_first",
+      "meaning": "exit first",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Disjoint minimum labels",
+      "op": "add",
+      "args": [
+        "exit0",
+        "exit1"
+      ],
+      "raw": [
+        "8",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "exit_all",
+      "meaning": "exit all",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Include last minimum label",
+      "op": "add",
+      "args": [
+        "exit_first",
+        "exit2"
+      ],
+      "raw": [
+        "11",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "exiting_slots",
+      "meaning": "exiting slots",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Choose sign and window",
+      "op": "multiply",
+      "args": [
+        "windows",
+        "signs"
+      ],
+      "raw": [
+        "4",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "links",
+      "meaning": "links",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Eleven exits per choice of slot",
+      "op": "multiply",
+      "args": [
+        "exiting_slots",
+        "exit_all"
+      ],
+      "raw": [
+        "44",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "two_positions",
+      "meaning": "two positions",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Independent choices of two spectator positions",
+      "op": "multiply",
+      "args": [
+        "window_sites",
+        "window_sites"
+      ],
+      "raw": [
+        "961",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "spectators",
+      "meaning": "spectators",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Third spectator in its original window",
+      "op": "multiply",
+      "args": [
+        "two_positions",
+        "window_sites"
+      ],
+      "raw": [
+        "29791",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "launch",
+      "meaning": "launch",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "All four positions in the launch support",
+      "op": "multiply",
+      "args": [
+        "spectators",
+        "window_sites"
+      ],
+      "raw": [
+        "923521",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "exits",
+      "meaning": "exits",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Each exterior destination has one internal predecessor",
+      "op": "multiply",
+      "args": [
+        "links",
+        "spectators"
+      ],
+      "raw": [
+        "1310804",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "escape_coefficient",
+      "meaning": "escape coefficient",
+      "source": "Beyond the windows v0.1 §§2,5.1 and Binding comparisons v0.1 §7",
+      "why": "Squared uniform amplitude weights all launch configurations equally",
+      "op": "divide",
+      "args": [
+        "exits",
+        "launch"
+      ],
+      "raw": [
+        "1310804",
+        "923521"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "wilson_shift",
+      "meaning": "Constant term in the field action",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Inherited offset puts the storage zero at a negative diamond product",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "1",
+        "1"
+      ],
+      "origin": "ASSUMED"
+    },
+    {
+      "id": "diamonds",
+      "meaning": "Nine-cell curl rows",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Two deletion paths between endpoints two covers apart",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "138",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "signed_product",
+      "meaning": "Diamond product",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "The two deletion orders differ in parity",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "-1",
+        "1"
+      ],
+      "origin": "EXACT_INPUT"
+    },
+    {
+      "id": "diamond_cost",
+      "meaning": "diamond cost",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Inherited shifted real part",
+      "op": "add",
+      "args": [
+        "wilson_shift",
+        "signed_product"
+      ],
+      "raw": [
+        "0",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "storage_total",
+      "meaning": "storage total",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "One contribution per diamond",
+      "op": "multiply",
+      "args": [
+        "diamonds",
+        "diamond_cost"
+      ],
+      "raw": [
+        "0",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "wilson_divisor",
+      "meaning": "Unselected action divisor",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Inherited denominator, no native selection claimed",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "100",
+        "1"
+      ],
+      "origin": "ASSUMED"
+    },
+    {
+      "id": "signed_W",
+      "meaning": "signed W",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Apply the inherited Wilson coefficient once",
+      "op": "divide",
+      "args": [
+        "storage_total",
+        "wilson_divisor"
+      ],
+      "raw": [
+        "0",
+        "100"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "det",
+      "meaning": "Pinned determinant",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Cofactor of connected graph Laplacian, checked with a second pin",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "105018460300316445167161782401334048614823936",
+        "1"
+      ],
+      "origin": "EXACT_INPUT"
+    },
+    {
+      "id": "quadratic",
+      "meaning": "Energy divisor",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Integrating a linear force gives the quadratic half",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "2",
+        "1"
+      ],
+      "origin": "EXACT_INPUT"
+    },
+    {
+      "id": "electric_scale",
+      "meaning": "electric scale",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Restore both the quadratic and inverse denominators",
+      "op": "multiply",
+      "args": [
+        "quadratic",
+        "det"
+      ],
+      "raw": [
+        "210036920600632890334323564802668097229647872",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "kinetic",
+      "meaning": "Signed hopping contraction",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Ray generated by integer recurrence in §5, tested also by oriented covers",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "-17836947546304",
+        "1"
+      ],
+      "origin": "PROTOCOL"
+    },
+    {
+      "id": "electric",
+      "meaning": "Raw electrical numerator",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Contract adjugate dipole form with squared trial entries",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "162411779154700409186039003131308107019409793415354671104",
+        "1"
+      ],
+      "origin": "PROTOCOL"
+    },
+    {
+      "id": "norm",
+      "meaning": "Squared ray length",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Sum the squares of all two-slot entries, positive by construction",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "3176305099295",
+        "1"
+      ],
+      "origin": "PROTOCOL"
+    },
+    {
+      "id": "scaled_hop",
+      "meaning": "scaled hop",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Bring hopping onto the electrical scale",
+      "op": "multiply",
+      "args": [
+        "electric_scale",
+        "kinetic"
+      ],
+      "raw": [
+        "-3746417535540706903158292227438557054832868110472335065088",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "ray_total",
+      "meaning": "ray total",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Add two numerators over that scale",
+      "op": "add",
+      "args": [
+        "scaled_hop",
+        "electric"
+      ],
+      "raw": [
+        "-3584005756386006493972253224307248947813458317056980393984",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "ray_den",
+      "meaning": "ray den",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "The Rayleigh quotient also divides by the squared ray length",
+      "op": "multiply",
+      "args": [
+        "electric_scale",
+        "norm"
+      ],
+      "raw": [
+        "667141341944009283773206456247197057651945398490845450240",
+        "1"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "ray",
+      "meaning": "ray",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Normalized energy of one full-graph pair",
+      "op": "divide",
+      "args": [
+        "ray_total",
+        "ray_den"
+      ],
+      "raw": [
+        "-3584005756386006493972253224307248947813458317056980393984",
+        "667141341944009283773206456247197057651945398490845450240"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "copies",
+      "meaning": "Independent copies",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Two neutral fragments, one full graph each",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "2",
+        "1"
+      ],
+      "origin": "COUNT"
+    },
+    {
+      "id": "two_copy_upper",
+      "meaning": "two copy upper",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Both copies can use this same trial",
+      "op": "multiply",
+      "args": [
+        "copies",
+        "ray"
+      ],
+      "raw": [
+        "-7168011512772012987944506448614497895626916634113960787968",
+        "667141341944009283773206456247197057651945398490845450240"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "sep_n",
+      "meaning": "Comparison numerator",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Chosen after bounded numerical search for a separating point",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "-2750",
+        "1"
+      ],
+      "origin": "PROTOCOL"
+    },
+    {
+      "id": "sep_d",
+      "meaning": "Comparison denominator",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Eight fractional binary positions, arithmetic control",
+      "op": "input",
+      "args": [],
+      "raw": [
+        "256",
+        "1"
+      ],
+      "origin": "PROTOCOL"
+    },
+    {
+      "id": "separator",
+      "meaning": "separator",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "One rational separator strictly between the certified sides",
+      "op": "divide",
+      "args": [
+        "sep_n",
+        "sep_d"
+      ],
+      "raw": [
+        "-2750",
+        "256"
+      ],
+      "origin": "DERIVED"
+    },
+    {
+      "id": "gap_floor",
+      "meaning": "gap floor",
+      "source": "Binding comparisons v0.1 §§2,5,6 and pair_and_cuts.json",
+      "why": "Gap certified by opposite one-sided bounds",
+      "op": "subtract",
+      "args": [
+        "separator",
+        "two_copy_upper"
+      ],
+      "raw": [
+        "372256923609794537475896165519552737640812483348973559808",
+        "170788183537666376645940852799282446758898022013656435261440"
+      ],
+      "origin": "DERIVED"
+    }
+  ],
+  "roots": []
+}
