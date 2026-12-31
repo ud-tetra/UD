@@ -1,0 +1,906 @@
+{
+  "protocol_sha256": "3a57ca43adb8b701402a14689833d6193ecef701a0c0151aa18b6aeac4a302dd",
+  "simulator": "ngspice-44.2 : Circuit level simulation program",
+  "max_error": [
+    0.0005196447317235978,
+    3.3032735274434516e-05
+  ],
+  "nominal": 32,
+  "adverse_rejected": {
+    "sign": true,
+    "wrong_setting": true,
+    "independent": true,
+    "branch_sensor": true,
+    "midpoint": true,
+    "missing": true,
+    "nonfinite": true
+  },
+  "sensitivity_n": 40,
+  "terminal": 31,
+  "whole": 20,
+  "misleading": 11,
+  "runs": [
+    {
+      "board": "pair",
+      "donor": "A",
+      "sign": -1,
+      "setting": "balanced",
+      "compatible": [
+        "balanced"
+      ],
+      "receiver": -1.9004825311977215e-14,
+      "fraction": 2.407889234258466e-28,
+      "work": [
+        -1.288110849954469e-15,
+        1.28811084995471e-15
+      ],
+      "max_err": 1.321309417300838e-05
+    },
+    {
+      "board": "pair",
+      "donor": "A",
+      "sign": -1,
+      "setting": "sum",
+      "compatible": [
+        "sum"
+      ],
+      "receiver": -1.1999991181282326,
+      "fraction": 0.9599985890056906,
+      "work": [
+        1.2799514324907404,
+        -0.32001214264384353
+      ],
+      "max_err": 1.3211673039278153e-05
+    },
+    {
+      "board": "pair",
+      "donor": "A",
+      "sign": -1,
+      "setting": "difference",
+      "compatible": [
+        "difference"
+      ],
+      "receiver": 1.1999991181277987,
+      "fraction": 0.9599985890049963,
+      "work": [
+        -0.320012142643847,
+        1.2799514324903198
+      ],
+      "max_err": 6.605836524600819e-06
+    },
+    {
+      "board": "pair",
+      "donor": "A",
+      "sign": -1,
+      "setting": "both",
+      "compatible": [
+        "both"
+      ],
+      "receiver": -3.812666489998684e-14,
+      "fraction": 9.690950509305923e-28,
+      "work": [
+        -1.8038969581910458e-14,
+        1.8038969581911423e-14
+      ],
+      "max_err": 8.25819974714579e-07
+    },
+    {
+      "board": "pair",
+      "donor": "A",
+      "sign": 1,
+      "setting": "balanced",
+      "compatible": [
+        "balanced"
+      ],
+      "receiver": -1.9004825311977215e-14,
+      "fraction": 2.407889234258466e-28,
+      "work": [
+        -1.288110849954469e-15,
+        1.28811084995471e-15
+      ],
+      "max_err": 1.321309417300838e-05
+    },
+    {
+      "board": "pair",
+      "donor": "A",
+      "sign": 1,
+      "setting": "sum",
+      "compatible": [
+        "sum"
+      ],
+      "receiver": -1.1999991181282326,
+      "fraction": 0.9599985890056906,
+      "work": [
+        1.2799514324907404,
+        -0.32001214264384353
+      ],
+      "max_err": 1.3211673039278153e-05
+    },
+    {
+      "board": "pair",
+      "donor": "A",
+      "sign": 1,
+      "setting": "difference",
+      "compatible": [
+        "difference"
+      ],
+      "receiver": 1.1999991181277987,
+      "fraction": 0.9599985890049963,
+      "work": [
+        -0.320012142643847,
+        1.2799514324903198
+      ],
+      "max_err": 6.605836524600819e-06
+    },
+    {
+      "board": "pair",
+      "donor": "A",
+      "sign": 1,
+      "setting": "both",
+      "compatible": [
+        "both"
+      ],
+      "receiver": -3.812666489998684e-14,
+      "fraction": 9.690950509305923e-28,
+      "work": [
+        -1.8038969581910458e-14,
+        1.8038969581911423e-14
+      ],
+      "max_err": 8.25819974714579e-07
+    },
+    {
+      "board": "pair",
+      "donor": "B",
+      "sign": -1,
+      "setting": "balanced",
+      "compatible": [
+        "balanced"
+      ],
+      "receiver": -6.997007008610906e-15,
+      "fraction": 7.343716061782521e-29,
+      "work": [
+        1.4973711769266132e-15,
+        -1.4973711769265398e-15
+      ],
+      "max_err": 1.321309411267513e-05
+    },
+    {
+      "board": "pair",
+      "donor": "B",
+      "sign": -1,
+      "setting": "sum",
+      "compatible": [
+        "sum"
+      ],
+      "receiver": -0.7999994120855008,
+      "fraction": 0.9599985890057204,
+      "work": [
+        1.2799514324905374,
+        -0.32001214264379485
+      ],
+      "max_err": 1.3211672645385769e-05
+    },
+    {
+      "board": "pair",
+      "donor": "B",
+      "sign": -1,
+      "setting": "difference",
+      "compatible": [
+        "difference"
+      ],
+      "receiver": 0.7999994120851852,
+      "fraction": 0.959998589004963,
+      "work": [
+        -0.3200121426437495,
+        1.279951432489959
+      ],
+      "max_err": 4.4038908056694464e-06
+    },
+    {
+      "board": "pair",
+      "donor": "B",
+      "sign": -1,
+      "setting": "both",
+      "compatible": [
+        "both"
+      ],
+      "receiver": -1.617552170269465e-14,
+      "fraction": 3.924712535315184e-28,
+      "work": [
+        -1.6144458682527684e-14,
+        1.6144458682528075e-14
+      ],
+      "max_err": 8.258199959370776e-07
+    },
+    {
+      "board": "pair",
+      "donor": "B",
+      "sign": 1,
+      "setting": "balanced",
+      "compatible": [
+        "balanced"
+      ],
+      "receiver": -6.997007008610906e-15,
+      "fraction": 7.343716061782521e-29,
+      "work": [
+        1.4973711769266132e-15,
+        -1.4973711769265398e-15
+      ],
+      "max_err": 1.321309411267513e-05
+    },
+    {
+      "board": "pair",
+      "donor": "B",
+      "sign": 1,
+      "setting": "sum",
+      "compatible": [
+        "sum"
+      ],
+      "receiver": -0.7999994120855008,
+      "fraction": 0.9599985890057204,
+      "work": [
+        1.2799514324905374,
+        -0.32001214264379485
+      ],
+      "max_err": 1.3211672645385769e-05
+    },
+    {
+      "board": "pair",
+      "donor": "B",
+      "sign": 1,
+      "setting": "difference",
+      "compatible": [
+        "difference"
+      ],
+      "receiver": 0.7999994120851852,
+      "fraction": 0.959998589004963,
+      "work": [
+        -0.3200121426437495,
+        1.279951432489959
+      ],
+      "max_err": 4.4038908056694464e-06
+    },
+    {
+      "board": "pair",
+      "donor": "B",
+      "sign": 1,
+      "setting": "both",
+      "compatible": [
+        "both"
+      ],
+      "receiver": -1.617552170269465e-14,
+      "fraction": 3.924712535315184e-28,
+      "work": [
+        -1.6144458682527684e-14,
+        1.6144458682528075e-14
+      ],
+      "max_err": 8.258199959370776e-07
+    },
+    {
+      "board": "tanks",
+      "donor": "A",
+      "sign": -1,
+      "setting": "balanced",
+      "compatible": [
+        "balanced",
+        "sum"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 3.3032735274434516e-05
+    },
+    {
+      "board": "tanks",
+      "donor": "A",
+      "sign": -1,
+      "setting": "sum",
+      "compatible": [
+        "balanced",
+        "sum"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 3.3032735274434516e-05
+    },
+    {
+      "board": "tanks",
+      "donor": "A",
+      "sign": -1,
+      "setting": "difference",
+      "compatible": [
+        "difference",
+        "both"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 2.064549946434004e-06
+    },
+    {
+      "board": "tanks",
+      "donor": "A",
+      "sign": -1,
+      "setting": "both",
+      "compatible": [
+        "difference",
+        "both"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 2.064549946434004e-06
+    },
+    {
+      "board": "tanks",
+      "donor": "A",
+      "sign": 1,
+      "setting": "balanced",
+      "compatible": [
+        "balanced",
+        "sum"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 3.3032735274434516e-05
+    },
+    {
+      "board": "tanks",
+      "donor": "A",
+      "sign": 1,
+      "setting": "sum",
+      "compatible": [
+        "balanced",
+        "sum"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 3.3032735274434516e-05
+    },
+    {
+      "board": "tanks",
+      "donor": "A",
+      "sign": 1,
+      "setting": "difference",
+      "compatible": [
+        "difference",
+        "both"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 2.064549946434004e-06
+    },
+    {
+      "board": "tanks",
+      "donor": "A",
+      "sign": 1,
+      "setting": "both",
+      "compatible": [
+        "difference",
+        "both"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 2.064549946434004e-06
+    },
+    {
+      "board": "tanks",
+      "donor": "B",
+      "sign": -1,
+      "setting": "balanced",
+      "compatible": [
+        "balanced",
+        "difference"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 2.2021823511740365e-05
+    },
+    {
+      "board": "tanks",
+      "donor": "B",
+      "sign": -1,
+      "setting": "sum",
+      "compatible": [
+        "sum",
+        "both"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 1.3763666313745769e-06
+    },
+    {
+      "board": "tanks",
+      "donor": "B",
+      "sign": -1,
+      "setting": "difference",
+      "compatible": [
+        "balanced",
+        "difference"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 2.2021823511740365e-05
+    },
+    {
+      "board": "tanks",
+      "donor": "B",
+      "sign": -1,
+      "setting": "both",
+      "compatible": [
+        "sum",
+        "both"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 1.3763666313745769e-06
+    },
+    {
+      "board": "tanks",
+      "donor": "B",
+      "sign": 1,
+      "setting": "balanced",
+      "compatible": [
+        "balanced",
+        "difference"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 2.2021823511740365e-05
+    },
+    {
+      "board": "tanks",
+      "donor": "B",
+      "sign": 1,
+      "setting": "sum",
+      "compatible": [
+        "sum",
+        "both"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 1.3763666313745769e-06
+    },
+    {
+      "board": "tanks",
+      "donor": "B",
+      "sign": 1,
+      "setting": "difference",
+      "compatible": [
+        "balanced",
+        "difference"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 2.2021823511740365e-05
+    },
+    {
+      "board": "tanks",
+      "donor": "B",
+      "sign": 1,
+      "setting": "both",
+      "compatible": [
+        "sum",
+        "both"
+      ],
+      "receiver": 0.0,
+      "fraction": 0.0,
+      "work": [],
+      "max_err": 1.3763666313745769e-06
+    }
+  ],
+  "sensitivity": [
+    {
+      "gamma": 0.005,
+      "delta": 0,
+      "donor": "A",
+      "setting": "balanced",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.01440126119748708,
+      "fraction": 8.842418114853794e-27
+    },
+    {
+      "gamma": 0.005,
+      "delta": 0,
+      "donor": "A",
+      "setting": "sum",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.014401501854291343,
+      "fraction": 0.94660526262685
+    },
+    {
+      "gamma": 0.005,
+      "delta": 0,
+      "donor": "A",
+      "setting": "difference",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.008401118690351206,
+      "fraction": 0.9466052626256043
+    },
+    {
+      "gamma": 0.005,
+      "delta": 0,
+      "donor": "A",
+      "setting": "both",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.0070004822241327425,
+      "fraction": 4.142215632982257e-27
+    },
+    {
+      "gamma": 0.005,
+      "delta": 0,
+      "donor": "B",
+      "setting": "balanced",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.014401261197429793,
+      "fraction": 8.935581201261054e-27
+    },
+    {
+      "gamma": 0.005,
+      "delta": 0,
+      "donor": "B",
+      "setting": "sum",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.014401501854077736,
+      "fraction": 0.9466052626268535
+    },
+    {
+      "gamma": 0.005,
+      "delta": 0,
+      "donor": "B",
+      "setting": "difference",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.005600745793572615,
+      "fraction": 0.9466052626255921
+    },
+    {
+      "gamma": 0.005,
+      "delta": 0,
+      "donor": "B",
+      "setting": "both",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.0070004822243170395,
+      "fraction": 3.738008948728111e-27
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0,
+      "donor": "A",
+      "setting": "balanced",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.05709330624521369,
+      "fraction": 5.5320962081580025e-27
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0,
+      "donor": "A",
+      "setting": "sum",
+      "terminal": false,
+      "whole": false,
+      "max_error": 0.05709354262887034,
+      "fraction": 0.9075348218485838
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0,
+      "donor": "A",
+      "setting": "difference",
+      "terminal": false,
+      "whole": false,
+      "max_error": 0.033251426925177796,
+      "fraction": 0.9075348218480891
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0,
+      "donor": "A",
+      "setting": "both",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.02770950005042694,
+      "fraction": 1.0134163139749333e-27
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0,
+      "donor": "B",
+      "setting": "balanced",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.05709330624659925,
+      "fraction": 5.061800242330566e-27
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0,
+      "donor": "B",
+      "setting": "sum",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.057093542629019556,
+      "fraction": 0.9075348218485908
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0,
+      "donor": "B",
+      "setting": "difference",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.02216761795012634,
+      "fraction": 0.907534821848071
+    },
+    {
+      "gamma": 0.02,
+      "delta": 0,
+      "donor": "B",
+      "setting": "both",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.027709500050864366,
+      "fraction": 9.713191214308646e-28
+    },
+    {
+      "gamma": 0.1,
+      "delta": 0,
+      "donor": "A",
+      "setting": "balanced",
+      "terminal": true,
+      "whole": false,
+      "max_error": 0.27243585779105395,
+      "fraction": 3.782218405606773e-28
+    },
+    {
+      "gamma": 0.1,
+      "delta": 0,
+      "donor": "A",
+      "setting": "sum",
+      "terminal": false,
+      "whole": false,
+      "max_error": 0.2724360738644429,
+      "fraction": 0.7246997741147673
+    },
+    {
+      "gamma": 0.1,
+      "delta": 0,
+      "donor": "A",
+      "setting": "difference",
+      "terminal": false,
+      "whole": false,
+      "max_error": 0.1573940400196543,
+      "fraction": 0.7246997741146358
+    },
+    {
+      "gamma": 0.1,
+      "delta": 0,
+      "donor": "A",
+      "setting": "both",
+      "terminal": true,
+      "whole": false,
+      "max_error": 0.1312277189004798,
+      "fraction": 4.470281725365162e-27
+    },
+    {
+      "gamma": 0.1,
+      "delta": 0,
+      "donor": "B",
+      "setting": "balanced",
+      "terminal": true,
+      "whole": false,
+      "max_error": 0.27243585779281343,
+      "fraction": 4.3373072175603055e-28
+    },
+    {
+      "gamma": 0.1,
+      "delta": 0,
+      "donor": "B",
+      "setting": "sum",
+      "terminal": false,
+      "whole": false,
+      "max_error": 0.27243607386459745,
+      "fraction": 0.7246997741147794
+    },
+    {
+      "gamma": 0.1,
+      "delta": 0,
+      "donor": "B",
+      "setting": "difference",
+      "terminal": false,
+      "whole": false,
+      "max_error": 0.10492936001309094,
+      "fraction": 0.7246997741146619
+    },
+    {
+      "gamma": 0.1,
+      "delta": 0,
+      "donor": "B",
+      "setting": "both",
+      "terminal": true,
+      "whole": false,
+      "max_error": 0.13122771890063978,
+      "fraction": 4.7696539960277354e-27
+    },
+    {
+      "gamma": 0,
+      "delta": 0.01,
+      "donor": "A",
+      "setting": "balanced",
+      "terminal": true,
+      "whole": false,
+      "max_error": 0.08408743892272927,
+      "fraction": 3.124561539203832e-29
+    },
+    {
+      "gamma": 0,
+      "delta": 0.01,
+      "donor": "A",
+      "setting": "sum",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.030280382628831592,
+      "fraction": 0.9726068277651709
+    },
+    {
+      "gamma": 0,
+      "delta": 0.01,
+      "donor": "A",
+      "setting": "difference",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.02536971731415938,
+      "fraction": 0.9856648904677404
+    },
+    {
+      "gamma": 0,
+      "delta": 0.01,
+      "donor": "A",
+      "setting": "both",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.02102198010927032,
+      "fraction": 4.348614908494862e-27
+    },
+    {
+      "gamma": 0,
+      "delta": 0.01,
+      "donor": "B",
+      "setting": "balanced",
+      "terminal": true,
+      "whole": false,
+      "max_error": 0.08448950353781537,
+      "fraction": 1.9674693404756575e-28
+    },
+    {
+      "gamma": 0,
+      "delta": 0.01,
+      "donor": "B",
+      "setting": "sum",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.024753031931528113,
+      "fraction": 0.9344691225298416
+    },
+    {
+      "gamma": 0,
+      "delta": 0.01,
+      "donor": "B",
+      "setting": "difference",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.021296295400764498,
+      "fraction": 0.9470151545411711
+    },
+    {
+      "gamma": 0,
+      "delta": 0.01,
+      "donor": "B",
+      "setting": "both",
+      "terminal": true,
+      "whole": true,
+      "max_error": 0.021126140489080604,
+      "fraction": 2.789270259210425e-27
+    },
+    {
+      "gamma": 0,
+      "delta": 0.05,
+      "donor": "A",
+      "setting": "balanced",
+      "terminal": true,
+      "whole": false,
+      "max_error": 0.4147707495422165,
+      "fraction": 1.7351305893113936e-26
+    },
+    {
+      "gamma": 0,
+      "delta": 0.05,
+      "donor": "A",
+      "setting": "sum",
+      "terminal": false,
+      "whole": false,
+      "max_error": 0.1668566779582834,
+      "fraction": 1.0187414362765115
+    },
+    {
+      "gamma": 0,
+      "delta": 0.05,
+      "donor": "A",
+      "setting": "difference",
+      "terminal": false,
+      "whole": false,
+      "max_error": 0.12672211818004575,
+      "fraction": 1.0894141249351759
+    },
+    {
+      "gamma": 0,
+      "delta": 0.05,
+      "donor": "A",
+      "setting": "both",
+      "terminal": true,
+      "whole": false,
+      "max_error": 0.10398834510456169,
+      "fraction": 5.0175864447444946e-27
+    },
+    {
+      "gamma": 0,
+      "delta": 0.05,
+      "donor": "B",
+      "setting": "balanced",
+      "terminal": true,
+      "whole": false,
+      "max_error": 0.42640731137606097,
+      "fraction": 9.996283781855024e-27
+    },
+    {
+      "gamma": 0,
+      "delta": 0.05,
+      "donor": "B",
+      "setting": "sum",
+      "terminal": false,
+      "whole": false,
+      "max_error": 0.12763342585942417,
+      "fraction": 0.833935733550583
+    },
+    {
+      "gamma": 0,
+      "delta": 0.05,
+      "donor": "B",
+      "setting": "difference",
+      "terminal": true,
+      "whole": false,
+      "max_error": 0.10763296802509248,
+      "fraction": 0.891787979822237
+    },
+    {
+      "gamma": 0,
+      "delta": 0.05,
+      "donor": "B",
+      "setting": "both",
+      "terminal": true,
+      "whole": false,
+      "max_error": 0.1066929736526077,
+      "fraction": 2.221177955766677e-27
+    }
+  ]
+}
