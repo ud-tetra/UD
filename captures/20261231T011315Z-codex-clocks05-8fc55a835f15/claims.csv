@@ -1,0 +1,14 @@
+id,kind,section,dependencies,result,evidence,decision,reopen
+OC01,EXACT,2,Paper I 4.1-4.2 and Shared Signals 0.4 section 5,Two readers have equal predictive space and explicit inverse histories,Full grade ranks 8 8 8 plus polynomial inverse,AUTO_LOCK conditional,Different topology or finite noisy reconstruction
+OC02,EXACT,3.1,Declared sign-crossing detector,One zero per dominant half-cycle under strict norm condition,Derivative inequality and endpoint signs,AUTO_LOCK conditional,No necessity claim when inequality fails
+OC03,EXACT,3.2,OC01 OC02,Constructed integer preparation gives irrational relative crossing rate,Projection and rational frequency bounds,AUTO_LOCK conditional,Change signal or preparation
+OC04,DERIVED,3.2,OC01 OC03,Choosing the same excited mode synchronizes ideal readouts,Normalized spectral polynomial,AUTO_LOCK conditional,Physical extraction and mode selection OPEN
+OC05,NO-GO,4,OC03 and C1-C3 in sink-reversal draft 0.3.2,Raw reversals cannot both track native commits to bounded error,Incidence bound and rate mismatch,AUTO_FREEZE one-to-one translation,New detector or explicit replacement rule
+OC06,EXACT,4.1,OC01 OC05,First count violation 7 and 5 then 14 and 12 at 24,Taylor enclosures and bit graph enumeration,AUTO_LOCK fixture,Other inputs or time windows
+OC07,EXACT,4.1,OC06,Final sampled counts stable within declared per-sample envelope,Finite memory interval propagation,AUTO_LOCK 769 samples only,Certify timing and calibration before physical use
+OC08,EXACT,5.1,Signed Pachner transition 0.1 and Shared Signals 0.4 section 4,Every face trace coincides in both union arms and top acceleration is diagonal for coupled arm,Symbolic matrices,AUTO_LOCK conditional,New connectivity or additional forcing
+OC09,NO-GO,5.2,OC08 and ideal component laws,Terminal traces alone cannot establish intercell transfer,Two independent passive resonators reproduce the full coherent response,AUTO_FREEZE mechanism attribution,Distinct internal intervention with identifiable consequence
+OC10,EXACT,5.3-5.4,OC08 OC09,Peak and internal return separate three ideal arms under the stated bounds,Analytic intervals and exact endpoint check,AUTO_LOCK conditional,Sampling or preparation outside contract
+OC11,CANDIDATE,BENCH,OC06 OC07 OC10,Two proposed SI bench tests,Protocol and four circuit files,OPEN_GATED,Qualified independent acquisition and review required
+OC12,NUMERICAL,6,OC11,20 nominal records and ten adverse controls behave as expected,Two synthetic solvers and replay,CONSTRUCTOR_ONLY,No hardware inference
+OC13,NUMERICAL,6,OC11,14 of 40 sweeps fail whole trace despite consistent simple feature,bench.json deterministic stress cases,RETAIN negative evidence,Independent hardware error model required

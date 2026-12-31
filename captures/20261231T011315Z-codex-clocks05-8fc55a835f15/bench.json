@@ -1,0 +1,372 @@
+{
+  "accepted": 26,
+  "dual_solver_error_less_than": 1e-09,
+  "negative_controls": [
+    "wrong_key_hash",
+    "missing_calibration",
+    "excess_error",
+    "clipped",
+    "bad_digest",
+    "missing_record",
+    "repeated_record",
+    "unverified_launch",
+    "swapped_labels",
+    "correct_return_wrong_waveform"
+  ],
+  "nominal": 20,
+  "physical_promotion": 0,
+  "rejected": 14,
+  "scope": "Synthetic SI circuits only. No hardware validation.",
+  "sweep": [
+    {
+      "arm": "coupled",
+      "max_voltage_error": 0.0,
+      "outcome": "coupled",
+      "perturbation": "loss",
+      "raw_feature": "coupled",
+      "value": 0
+    },
+    {
+      "arm": "coupled",
+      "max_voltage_error": 0.00507509,
+      "outcome": "coupled",
+      "perturbation": "loss",
+      "raw_feature": "coupled",
+      "value": 0.005
+    },
+    {
+      "arm": "coupled",
+      "max_voltage_error": 0.02018193,
+      "outcome": "coupled",
+      "perturbation": "loss",
+      "raw_feature": "coupled",
+      "value": 0.02
+    },
+    {
+      "arm": "coupled",
+      "max_voltage_error": 0.09784004,
+      "outcome": "reject",
+      "perturbation": "loss",
+      "raw_feature": "coupled",
+      "value": 0.1
+    },
+    {
+      "arm": "coupled",
+      "max_voltage_error": 0.18840935,
+      "outcome": "reject",
+      "perturbation": "loss",
+      "raw_feature": "coupled",
+      "value": 0.2
+    },
+    {
+      "arm": "coupled",
+      "max_voltage_error": 0.01335013,
+      "outcome": "coupled",
+      "perturbation": "dev",
+      "raw_feature": "coupled",
+      "value": -0.01
+    },
+    {
+      "arm": "coupled",
+      "max_voltage_error": 0.00134097,
+      "outcome": "coupled",
+      "perturbation": "dev",
+      "raw_feature": "coupled",
+      "value": -0.001
+    },
+    {
+      "arm": "coupled",
+      "max_voltage_error": 0.00134231,
+      "outcome": "coupled",
+      "perturbation": "dev",
+      "raw_feature": "coupled",
+      "value": 0.001
+    },
+    {
+      "arm": "coupled",
+      "max_voltage_error": 0.01348399,
+      "outcome": "coupled",
+      "perturbation": "dev",
+      "raw_feature": "coupled",
+      "value": 0.01
+    },
+    {
+      "arm": "coupled",
+      "max_voltage_error": 0.015625,
+      "outcome": "coupled",
+      "perturbation": "noise",
+      "raw_feature": "coupled",
+      "value": 0.015625
+    },
+    {
+      "arm": "disconnected",
+      "max_voltage_error": 0.0,
+      "outcome": "disconnected",
+      "perturbation": "loss",
+      "raw_feature": "disconnected",
+      "value": 0
+    },
+    {
+      "arm": "disconnected",
+      "max_voltage_error": 0.00549626,
+      "outcome": "disconnected",
+      "perturbation": "loss",
+      "raw_feature": "disconnected",
+      "value": 0.005
+    },
+    {
+      "arm": "disconnected",
+      "max_voltage_error": 0.02186243,
+      "outcome": "disconnected",
+      "perturbation": "loss",
+      "raw_feature": "disconnected",
+      "value": 0.02
+    },
+    {
+      "arm": "disconnected",
+      "max_voltage_error": 0.10611603,
+      "outcome": "reject",
+      "perturbation": "loss",
+      "raw_feature": "disconnected",
+      "value": 0.1
+    },
+    {
+      "arm": "disconnected",
+      "max_voltage_error": 0.20458203,
+      "outcome": "reject",
+      "perturbation": "loss",
+      "raw_feature": "disconnected",
+      "value": 0.2
+    },
+    {
+      "arm": "disconnected",
+      "max_voltage_error": 0.03461112,
+      "outcome": "reject",
+      "perturbation": "dev",
+      "raw_feature": "disconnected",
+      "value": -0.01
+    },
+    {
+      "arm": "disconnected",
+      "max_voltage_error": 0.00349099,
+      "outcome": "disconnected",
+      "perturbation": "dev",
+      "raw_feature": "disconnected",
+      "value": -0.001
+    },
+    {
+      "arm": "disconnected",
+      "max_voltage_error": 0.00349768,
+      "outcome": "disconnected",
+      "perturbation": "dev",
+      "raw_feature": "disconnected",
+      "value": 0.001
+    },
+    {
+      "arm": "disconnected",
+      "max_voltage_error": 0.03528591,
+      "outcome": "reject",
+      "perturbation": "dev",
+      "raw_feature": "disconnected",
+      "value": 0.01
+    },
+    {
+      "arm": "disconnected",
+      "max_voltage_error": 0.015625,
+      "outcome": "disconnected",
+      "perturbation": "noise",
+      "raw_feature": "disconnected",
+      "value": 0.015625
+    },
+    {
+      "arm": "hold",
+      "max_voltage_error": 0.0,
+      "outcome": "hold",
+      "perturbation": "loss",
+      "raw_feature": "hold",
+      "value": 0
+    },
+    {
+      "arm": "hold",
+      "max_voltage_error": 0.00216105,
+      "outcome": "hold",
+      "perturbation": "loss",
+      "raw_feature": "hold",
+      "value": 0.005
+    },
+    {
+      "arm": "hold",
+      "max_voltage_error": 0.008585,
+      "outcome": "hold",
+      "perturbation": "loss",
+      "raw_feature": "hold",
+      "value": 0.02
+    },
+    {
+      "arm": "hold",
+      "max_voltage_error": 0.04141864,
+      "outcome": "reject",
+      "perturbation": "loss",
+      "raw_feature": "hold",
+      "value": 0.1
+    },
+    {
+      "arm": "hold",
+      "max_voltage_error": 0.0793226,
+      "outcome": "reject",
+      "perturbation": "loss",
+      "raw_feature": "hold",
+      "value": 0.2
+    },
+    {
+      "arm": "hold",
+      "max_voltage_error": 0.01413529,
+      "outcome": "hold",
+      "perturbation": "dev",
+      "raw_feature": "hold",
+      "value": -0.01
+    },
+    {
+      "arm": "hold",
+      "max_voltage_error": 0.00141414,
+      "outcome": "hold",
+      "perturbation": "dev",
+      "raw_feature": "hold",
+      "value": -0.001
+    },
+    {
+      "arm": "hold",
+      "max_voltage_error": 0.00141429,
+      "outcome": "hold",
+      "perturbation": "dev",
+      "raw_feature": "hold",
+      "value": 0.001
+    },
+    {
+      "arm": "hold",
+      "max_voltage_error": 0.01415105,
+      "outcome": "hold",
+      "perturbation": "dev",
+      "raw_feature": "hold",
+      "value": 0.01
+    },
+    {
+      "arm": "hold",
+      "max_voltage_error": 0.015625,
+      "outcome": "hold",
+      "perturbation": "noise",
+      "raw_feature": "hold",
+      "value": 0.015625
+    },
+    {
+      "arm": "chain",
+      "max_voltage_error": 0.0,
+      "outcome": "chain",
+      "perturbation": "loss",
+      "raw_feature": [
+        14,
+        12
+      ],
+      "value": 0
+    },
+    {
+      "arm": "chain",
+      "max_voltage_error": 0.1670735,
+      "outcome": "reject",
+      "perturbation": "loss",
+      "raw_feature": [
+        14,
+        12
+      ],
+      "value": 0.005
+    },
+    {
+      "arm": "chain",
+      "max_voltage_error": 0.61213114,
+      "outcome": "reject",
+      "perturbation": "loss",
+      "raw_feature": [
+        14,
+        12
+      ],
+      "value": 0.02
+    },
+    {
+      "arm": "chain",
+      "max_voltage_error": 2.04925796,
+      "outcome": "reject",
+      "perturbation": "loss",
+      "raw_feature": [
+        14,
+        12
+      ],
+      "value": 0.1
+    },
+    {
+      "arm": "chain",
+      "max_voltage_error": 2.79001041,
+      "outcome": "reject",
+      "perturbation": "loss",
+      "raw_feature": [
+        14,
+        12
+      ],
+      "value": 0.2
+    },
+    {
+      "arm": "chain",
+      "max_voltage_error": 0.16855177,
+      "outcome": "reject",
+      "perturbation": "dev",
+      "raw_feature": [
+        14,
+        12
+      ],
+      "value": -0.01
+    },
+    {
+      "arm": "chain",
+      "max_voltage_error": 0.01647837,
+      "outcome": "chain",
+      "perturbation": "dev",
+      "raw_feature": [
+        14,
+        12
+      ],
+      "value": -0.001
+    },
+    {
+      "arm": "chain",
+      "max_voltage_error": 0.01638891,
+      "outcome": "chain",
+      "perturbation": "dev",
+      "raw_feature": [
+        14,
+        12
+      ],
+      "value": 0.001
+    },
+    {
+      "arm": "chain",
+      "max_voltage_error": 0.17652878,
+      "outcome": "reject",
+      "perturbation": "dev",
+      "raw_feature": [
+        14,
+        12
+      ],
+      "value": 0.01
+    },
+    {
+      "arm": "chain",
+      "max_voltage_error": 0.015625,
+      "outcome": "chain",
+      "perturbation": "noise",
+      "raw_feature": [
+        14,
+        12
+      ],
+      "value": 0.015625
+    }
+  ]
+}
