@@ -2,6 +2,8 @@
 
 This repository is an append-only mirror and collaborative research record. The UD portal, accepted frozen results and versioned source files jointly supply project state. Physical promotion remains 0 unless an independently tested correspondence has its own explicit promotion receipt.
 
+On every start, resume or review load [BOOTLOADER.md](BOOTLOADER.md) and [UD-INT-001 v1.1](docs/governance/UD_Integer_and_Fraction_Provenance_v1.1.md) before calculating. Preserve the original signed numerator, denominator, factors, source IDs and reason for each division. Retain zero’s denominator. Keep irrational coefficients symbolic with their generating equation and selected branch. Never replace an exact source ratio with a reduced fraction, decimal or percentage. Justified working simplifications require a separate equivalence record. Label measurements, fits and necessary numerical estimates separately with their precision and uncertainty. Freeze unsupported native uses and preserve the evidence status of inputs. The v1.1 amendment controls over earlier reduction and decimal-display preferences.
+
 For every artifact-producing turn:
 1. Read the latest repository state and applicable governance before deriving claims.
 2. Use a unique `captures/<UTC timestamp>-<contributor>-<UUID>/` directory. Preserve filenames and bytes inside it; never replace old artifacts.

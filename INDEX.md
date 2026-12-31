@@ -2,6 +2,7 @@
 
 Initial capture: [2026-10-07T191951Z-codex-ud-bootstrap-5170f8b8](captures/2026-10-07T191951Z-codex-ud-bootstrap-5170f8b8/RECEIPT.json).
 
+- [Research boot](BOOTLOADER.md) and [UD-INT-001 v1.1](docs/governance/UD_Integer_and_Fraction_Provenance_v1.1.md) · original integer expressions are authoritative
 - [Contribution contract](CONTRIBUTING.md)
 - [Artifact and capture instructions](AGENTS.md)
 - [Repository structure and restoration](docs/STRUCTURE.md)
