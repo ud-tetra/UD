@@ -1,0 +1,282 @@
+{
+  "P01": {
+    "Origin": "Definition of the complete graph K4 / tetrahedral seed.",
+    "Depends on": "K4 primitive"
+  },
+  "P02": {
+    "Origin": "E = C(4,2) = 6.",
+    "Depends on": "V=4"
+  },
+  "P03": {
+    "Origin": "Permutation group of 4 vertices.",
+    "Depends on": "V=4"
+  },
+  "P04": {
+    "Origin": "Three opposite-edge pairs; one binary parity/orientation bit per pair.",
+    "Depends on": "6 edges grouped into 3 opposite pairs"
+  },
+  "P05": {
+    "Origin": "S4 ordering sector times the 8-state theta fiber.",
+    "Depends on": "P03, P04"
+  },
+  "P06": {
+    "Origin": "One balanced theta reference state (0,0,0) selected from the 8-state fiber; the remaining seven are deficit/burden states.",
+    "Depends on": "P04 + unique-reference closure rule"
+  },
+  "P07": {
+    "Origin": "Face-sharing recurrence filter: cleaner theta closure, lower residue burden, fewer extra global rules.",
+    "Depends on": "N1 packet layer + recurrence protocol"
+  },
+  "P08": {
+    "Origin": "Vertex-sharing high-connectivity branch retained as admissible alternate.",
+    "Depends on": "N1 packet layer + recurrence protocol"
+  },
+  "P09": {
+    "Origin": "N2_default=4*192; N2_dense=12*192.",
+    "Depends on": "P05, P07, P08"
+  },
+  "P10": {
+    "Origin": "K4 vertex support times theta orientation support.",
+    "Depends on": "P01, P04"
+  },
+  "F01": {
+    "Origin": "For a regular d-simplex, N=d+1 unit simplex vectors span d dimensions and satisfy sum_i v_i v_i^T=((d+1)/d) I_d.",
+    "Depends on": "regular d-simplex centered categorical construction"
+  },
+  "F02": {
+    "Origin": "Centered one-hot simplex address u_i=e_i-(1/(d+1))1 has ||u_i||^2=d/(d+1); C_d=1/R_d for d>=1.",
+    "Depends on": "F01 centered categorical construction"
+  },
+  "F03": {
+    "Origin": "Four equal unit tetrahedral face normals satisfy sum_f n_f n_f^T=(4/3) I_3.",
+    "Depends on": "regular tetrahedron + equal unit-normal weighting"
+  },
+  "F04": {
+    "Origin": "For centered tetrahedral categorical vectors u_i=e_i-(1/4)1, ||u_i||^2=3/4.",
+    "Depends on": "F02 with d=3"
+  },
+  "F05": {
+    "Origin": "Five centered categorical states span a four-dimensional regular-simplex address space with frame operator (5/4)I_4.",
+    "Depends on": "F01 with d=4"
+  },
+  "F06": {
+    "Origin": "Sym^2(3)=1+2+3 under S4, so removing the trace leaves Sym^2_0(3)=2+3 with total dimension 5.",
+    "Depends on": "tetrahedral S4 retained 3-representation"
+  },
+  "C01": {
+    "Origin": "Delta_theta / N1.",
+    "Depends on": "P05, P06"
+  },
+  "C02": {
+    "Origin": "1 - 7/192.",
+    "Depends on": "C01"
+  },
+  "C03": {
+    "Origin": "(7/192)/4.",
+    "Depends on": "C01, P01"
+  },
+  "C04": {
+    "Origin": "Log ratio between total and retained capacities.",
+    "Depends on": "P05, C02"
+  },
+  "C05": {
+    "Origin": "For retained standard-3 tetrahedral m, dim Sym^2(m)=6 and removing the invariant trace line gives dim Sym^2_0(m)=5; equivalently Sym^2_0(3)=2+3.",
+    "Depends on": "tetrahedral retained standard-3 representation + S4 decomposition Sym^2(3)=1+2+3"
+  },
+  "C06": {
+    "Origin": "Exact arithmetic (7/192)/5 after independently deriving both r_Delta and dim Sym^2_0(m)=5.",
+    "Depends on": "C01,C05"
+  },
+  "C07": {
+    "Origin": "(E*Delta + 1)/Delta = (6*7+1)/7 = 43/7; equivalently support numerator 43 = E^2+E+1 in the earlier support theorem.",
+    "Depends on": "P02, P06 + support-count theorem"
+  },
+  "C08": {
+    "Origin": "2*2^3 + 1 - 1/E = 16 + 1 - 1/6 = 101/6.",
+    "Depends on": "P04, P02 + parity/identity/rebate interpretation"
+  },
+  "C09": {
+    "Origin": "Delta / 2^3.",
+    "Depends on": "P06, P04"
+  },
+  "C10": {
+    "Origin": "Dimension/saturation constructions in earlier UD; later work also uses 2/3 as Z3 modulation saturation.",
+    "Depends on": "context-specific"
+  },
+  "Q01": {
+    "Origin": "Opposite-edge pairing dyad sums S_i with isotropic 2/3 I_3 removed.",
+    "Depends on": "tetrahedral opposite-edge pairing classes"
+  },
+  "Q02": {
+    "Origin": "Direct norm of diag(-2/3,1/3,1/3).",
+    "Depends on": "Q01"
+  },
+  "Q03": {
+    "Origin": "Normalize Q_i by sqrt(3/2); the three normalized operators form a regular 2-simplex with frame constant 3/2.",
+    "Depends on": "Q01,Q02"
+  },
+  "Q04": {
+    "Origin": "Current source-compatible equal-cell star Hamiltonian.",
+    "Depends on": "equal-cell S4-invariant fine/star source construction"
+  },
+  "Q05": {
+    "Origin": "Current source-compatible equal-cell star Hamiltonian.",
+    "Depends on": "equal-cell S4-invariant fine/star source construction"
+  },
+  "Q06": {
+    "Origin": "Equal-cell star blocks are S4 scalars and radial boundary has zero qq/qm retained blocks, forcing the pairing-2 projection in q to zero.",
+    "Depends on": "Q04,Q05 + radial Feshbach typing + pairing projector"
+  },
+  "Q07": {
+    "Origin": "Exact retained boundary self-energy spectrum.",
+    "Depends on": "current radial boundary source/Feshbach reduction"
+  },
+  "Q08": {
+    "Origin": "(0 + 1/9 + 1/3)/3 = 4/27.",
+    "Depends on": "Q07"
+  },
+  "Q09": {
+    "Origin": "Subtract Q08 isotropic mean from Q07 spectrum.",
+    "Depends on": "Q07,Q08"
+  },
+  "Q10": {
+    "Origin": "Sum of squares of Q09 eigenvalues.",
+    "Depends on": "Q09"
+  },
+  "Q11": {
+    "Origin": "a_star*b_star=(3/2)(11/4)=33/8.",
+    "Depends on": "Q04,Q05"
+  },
+  "Q12": {
+    "Origin": "b_star/a_star=(11/4)/(3/2)=11/6.",
+    "Depends on": "Q04,Q05"
+  },
+  "Q13": {
+    "Origin": "Schur/Feshbach resolvent family used by the exact retained radial boundary reduction; absolute radial coupling/gap normalization remains source-open.",
+    "Depends on": "radial boundary reduction + open beta_F,Delta_F,zeta provenance"
+  },
+  "Q14": {
+    "Origin": "From Q_src=W_A Q_A+W_B Q_B+W_C Q_C with W_A=barW+2*kappa/3 and W_B=W_C=barW-kappa/3.",
+    "Depends on": "Q01,Q03,Q04,Q05 + PAIRING_QUADRUPOLE_LINEAR_HAMILTONIAN_SOURCE_IS_EXACTLY_EDGE_CLASS_WEIGHT_CONTRAST_THEOREM"
+  },
+  "Q15": {
+    "Origin": "Would come from Pi_2(T_partial) and Pi_3(T_partial) after representation alignment.",
+    "Depends on": "explicit retained-m S4 representation rho_m(g) or intertwiner U"
+  },
+  "Q16": {
+    "Origin": "(1/5) Tr(T_partial^2)=(1/5)(14/243)=14/1215.",
+    "Depends on": "C05,Q10"
+  },
+  "Q17": {
+    "Origin": "Would be derived from an explicit native retained-to-radial coupling block B_F. Current source corpus supplies no primitive normalization.",
+    "Depends on": "explicit radial fine Hamiltonian/coupling block"
+  },
+  "Q18": {
+    "Origin": "Would be derived from an explicit vertical Hamiltonian block D_F, e.g. D_F=Delta_F I only if proven. Current source corpus does not supply it.",
+    "Depends on": "explicit radial vertical Hamiltonian D_F"
+  },
+  "Q19": {
+    "Origin": "The response family is a function of zeta, but no current source selects one physical/operative zeta.",
+    "Depends on": "physical/source state-selection rule for radial fine sector"
+  },
+  "Q20": {
+    "Origin": "The three opposite-edge pairing classes form the 3-state permutation representation 1+2; mean removal leaves the exact 2-irrep source coordinates.",
+    "Depends on": "Q01 + opposite-edge pairing classes A,B,C + source weights W_A,W_B,W_C"
+  },
+  "Q21": {
+    "Origin": "Frobenius norm of Q_src=sum_i W_i Q_i in the Q_A,Q_B,Q_C tight-frame realization.",
+    "Depends on": "Q01,Q02,Q20"
+  },
+  "G01": {
+    "Origin": "R10a three-channel consistency triangle: Poisson response, action normalization, and geodesic/path-cost response converged to the same value.",
+    "Depends on": "weak-field, source, coarse-graining, variation, and cross-calibration protocols"
+  },
+  "G02": {
+    "Origin": "Action-channel extraction satisfying 1/(16*pi*beta_A)=3/(4*pi).",
+    "Depends on": "G01 action-calibration branch"
+  },
+  "G03": {
+    "Origin": "Earlier discrete Gauss-Bonnet/curvature-normalization route.",
+    "Depends on": "legacy curvature normalization assumptions"
+  },
+  "G04": {
+    "Origin": "R10a protocol gate.",
+    "Depends on": "simulation test design"
+  },
+  "B01": {
+    "Origin": "Earlier coupling-ratio construction with standard GUT normalization; 13 also tied to K4 boundary-simplex count in legacy work.",
+    "Depends on": "legacy gauge normalization + 1/pi bridge"
+  },
+  "B02": {
+    "Origin": "alpha_dist * (S0/V) with alpha_dist=3/(4*pi^2) and S0/V=43/28.",
+    "Depends on": "S0 + legacy 1/pi normalization/coupling law"
+  },
+  "B03": {
+    "Origin": "1/(alpha_2 sin^2 theta_W) in the older gauge bridge.",
+    "Depends on": "B01 + legacy alpha_2 normalization"
+  },
+  "B04": {
+    "Origin": "Exponential fit to simulated Omega convergence over genesis levels.",
+    "Depends on": "specific simulation protocol/window"
+  },
+  "B05": {
+    "Origin": "Candidate expression from tetrahedral/topological contraction reasoning.",
+    "Depends on": "proposed contraction mechanism"
+  },
+  "B06": {
+    "Origin": "Conditional consequence of rho_candidate=2^(-1/6).",
+    "Depends on": "B05"
+  },
+  "H01": {
+    "Origin": "Combines inverse deficit ratio, candidate 32-layer depth, and a proposed 11/3 reflection/boundary factor.",
+    "Depends on": "C01, P10, H02"
+  },
+  "H02": {
+    "Origin": "Legacy “Topological Reflection Limit” / path-count normalization claim.",
+    "Depends on": "boundary-path combinatorics not yet cleanly re-proven"
+  },
+  "H03": {
+    "Origin": "Different cosmology/screen-normalization branches used different definitions at different times.",
+    "Depends on": "branch-specific screen construction"
+  },
+  "H04": {
+    "Origin": "Target-blind rebase retains Path A as the only structurally derived baseline among the compared Lambda routes.",
+    "Depends on": "S0 plus branch-specific E_gs/screen construction"
+  },
+  "H05": {
+    "Origin": "Legacy correction inserted into Path C Lambda support normalization.",
+    "Depends on": "legacy branch reasoning"
+  },
+  "O01": {
+    "Origin": "Dynamic capacity ratio under current parameter-exclusion governance.",
+    "Depends on": "active/capacity counts at tick n"
+  },
+  "O02": {
+    "Origin": "K2B rupture-frontier repair; suppresses off-diagonal overdepth while preserving diagonal address behavior under tested scope.",
+    "Depends on": "K2B delayed-feedback address grammar"
+  },
+  "O03": {
+    "Origin": "run-packet stress and stability sweeps",
+    "Depends on": "test design"
+  },
+  "O04": {
+    "Origin": "parameter-exclusion governance",
+    "Depends on": "runtime environment"
+  },
+  "O05": {
+    "Origin": "Master Appearance Equation governance",
+    "Depends on": "external/current runtime state"
+  },
+  "L01": {
+    "Origin": "OLD9 five-channel carrier archive; first two channels form a determinant-one symplectic squeeze.",
+    "Depends on": "OLD9 archival transfer matrix"
+  },
+  "X01": {
+    "Origin": "Hand-selected phenomenological multiplier.",
+    "Depends on": "target-alignment behavior"
+  },
+  "X02": {
+    "Origin": "Fit to orbital spectra.",
+    "Depends on": "empirical calibration data"
+  }
+}

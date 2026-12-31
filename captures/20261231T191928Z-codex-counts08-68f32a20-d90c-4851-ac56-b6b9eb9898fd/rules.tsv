@@ -1,0 +1,85 @@
+P01-P06	COUNT	Old §7, P §3	Four labels, choose two for each edge. Permute the labels, give the three disjoint edge pairs two choices each and designate one reference. P06 is conditional on that designation.
+P07-P08	INPUT	Old §7	Keep 4 and 12 as separately selected branching counts. Changing the sharing rule changes the model.
+P09	TRACE	P05 P07 P08	Two outputs 4·192 and 12·192. The slash in this field separates alternatives. It is not division.
+P10	TRACE	P01 P04	4·2³ gives the proposed layer count. No termination or attenuation law follows.
+F01-F05	TRACE	Old §7, Frame	Use u_i=e_i−1/(d+1) on the centered simplex, with 1 the all-ones vector. The squared norm has numerator d²+d over (d+1)². The d+1 unit vectors on d axes give frame constant (d+1)/d only for d>0. F02 at d=0 is zero without a reciprocal.
+F06 C05	COUNT	Seat §I	Three diagonal and three off-diagonal entries less one trace. The two diagonal contrasts and three off-diagonals have different symmetry.
+C01	TRACE	P05 P06, Old §7	Deficit count over exposure capacity. This arithmetic does not specify seven distinguished packet states or a sampling law.
+C02	TRACE	P05 C01	Subtract the deficit from the original whole before division. No spectral-index inference.
+C03	TRACE	C01 P01, Old §7	A declared allocation over four vertices. Load capacity requires a separate law.
+C04	TRACE	P05 C02, Review	Take the logarithm of total divided by retained count. A rate would need an update and a scale parameter.
+C06	TRACE	C01 C05, Seat	Divide by the dimension as bookkeeping only. No nonzero equivariant linear map from a scalar into 2 ⊕ 3.
+C07	HISTORY	Old §7, Anc, Alt §5, J §3	Keep E·Δ+1, E²+E+1 and the conditional matrix support as separate constructions. A six-edge closed cover fails. No recovered selector.
+C08	HISTORY	Old §7, Anc, Site86 Q295–297 Q324–325	Seed counts parity doubling of 2³ choices, one offset and one edge rebate. Do not take a second copy of the rebate. Further burden terms remain open.
+C09	HISTORY	Old §7, P04 P06	Deficit over the binary fiber. Do not infer that C01 counts the same fraction of the full product.
+C10	OPEN	Old §7	Agreement, modulation and legacy mass relation have distinct context labels. No common mechanism follows.
+Q01-Q03	TRACE	Frame §§XII–XIII	Subtract trace from the opposite-edge dyads. Square the three signed entries over 3². Unit normalization precedes the three-vector frame sum on two axes.
+Q04-Q05	CONDITIONAL	Star §II, addendum §4	Four equal children, minimum-norm face lift and centered child burdens. Retain both quoted block ratios and the separate 24/16 and 11/4 construction.
+Q06 Q22	CONDITIONAL	Q04 Q20, L	Equal class weights give zero contrast. The recorded zero is an algebraic projection, not an empty sample.
+Q07	CONDITIONAL	Star §I, Modes §2, Gate	S=NᵀN/3². Check the pencil against the explicitly declared G. Euclidean and generalized spectra differ. The historical fine chart is open.
+Q08-Q10	TRACE	Q07, Split §I	Bring the three eigenvalues to the declared scale of 3², divide their sum by three, center and square. Keep trace before normalization.
+Q11-Q12	TRACE	Old §7, Q04 Q05	Use respectively the product ab and quotient b/a. Preserve both upstream star branches.
+Q13	CONDITIONAL	Star §I, Shape §V	Keep the Schur denominator ζ−Δ_F nonzero. Positive burden block needs b+λ·max(μ)>0 for negative λ.
+Q14	AMENDED	Direct §VII, Half §§1 and 5, addendum §4	For W_B=W_C keep K_q=aI+hκQ_A. Require a−2hκ/3>0 and a+hκ/3>0. Use h=1 for Q14 and h=1/2 for Phase 6. No unqualified reuse.
+Q15	OPEN	Split §§II–IV, Gate, Map, addendum §4	The integer lift gives a conditional split. No independent identification of the historical basis or fine metric. Retain the unrestricted no-go.
+Q16	TRACE	Q10 C05	Divide the uncontracted trace-square numerator by its original square denominator times the number of trace-free coordinates.
+Q17-Q19	OPEN	Old §7, Star	Require independent radial coupling, gap and evaluation-point rule. Never infer any of them by matching a frequency.
+Q20-Q21	TRACE	Old §6	Subtract the average of the three class weights. Sum the three squared deviations or divide the three pairwise squared differences by the number of classes.
+Q23-Q24	CONDITIONAL	L Q23–26	Retain ordered ij and ji contributions, the source multiplier and the stated symmetrization separately. Weights and source histories required.
+Q25-Q26	OPEN	L Q25–26	Unresolved weight and route inputs. A shared name does not resolve the source.
+Q27	TRACE	Dyad Q27	Divide the q block by the equal edge-dyad sum. No event-time interpretation.
+Q28-Q29	CONDITIONAL	Shell §C, Edge §III, L Q28–29	The 6 axial and 12 face diagonals give (2+8)I. Matching the edge-dyad second moment gives a positive square root conditionally. The primitive list is unverified.
+Q30	HISTORY	L Q30	Pilot parameter only. No retrospective integer law.
+Q31-Q34	TRACE	Cells, Rings, Return	Subtract the real two-dimensional character from the identity trace. Ring transpositions have trace zero. A commutator of different swaps is a three-cycle. Retain the sum over 720 edge rings.
+Q35	CONDITIONAL	Site86 Q35, G05	Representation-normalized endpoint defect. Concatenation has its own holonomy. Do not promote this to a history integral.
+Q36	OPEN	L Q36	Path and packet scales require distinct functionals until a measured or derived map exists.
+Q37-Q38	COUNT	Cells §§I–II	Compatible repeated-label faces plus all-distinct faces with matching opposite labels, versus all-distinct faces with different labels. Whole is 1,200 dual overlaps per case.
+Q39-Q42	COUNT	Rings §§II–IV	Parity of corrected ring mismatch counts changes the 720 original transpositions. The raw mismatch count on dual faces is separately typed from the change of ring cost.
+Q43-Q45	TRACE	Shape §§II–IV	On the nonzero-shift branch, take differences of (0,1,3) in units of the boundary eigenvalue increment. Center by subtracting the mean of all three. A zero splitting gives no ratio.
+Q46-Q47	TRACE	Null §§I–II, Q11	Kernel kills every coupling contribution on the blind mode. Full phase return in the chosen parameter is 2π/√(ab).
+Q48	TRACE	P §4, L Q48 Q86	The K4 centered vertex Laplacian acts as four. Invert only on the mean-zero image and retain the continuity orientation.
+Q49-Q52	COUNT	P §§4–5	Nonaugmented tetrahedron. One constant mode, seven conjugate pairs, edge gradients of rank three and three cycles. A full period uses two half turns.
+Q53-Q54	TRACE	Q49–52	Tensor with a local pair plane of dimension two. Do not propagate local active counts to a global twisted kernel.
+Q55-Q56	CONDITIONAL	Rings §IV	The full permutation-plane action has no fixed line. The subgroup generated by a single transposition fixes one axis. Requires the named holonomy images.
+Q57-Q60	TRACE	Return, Rings	Split by ring class, then average trace per fiber dimension over all rings. The count of split rings, curvature sum and return correlation are distinct observables.
+Q61-Q62	TRACE	L Q61–62	Three-point permutation traces count fixed points. Squared normalized standard characters yield the Bell proxy for the identity, swap and cycle.
+Q63-Q67	FORM	L Q63–67	State trace → modulus → negative logarithm on positive modulus. At zero use extended infinity. Slit and Bell readouts require separate hypotheses.
+Q68-Q73	TRACE	Q61–62, L Q68–73	Use the mixed two-dimensional state, then the signed standard character over its dimension. Preserve magnitude, proxy square, logarithm and CHSH expression as different readouts.
+Q74-Q75	CONDITIONAL	L Q74–75	Multiplication requires the declared factorization. A swap kills a factor, otherwise m cycle factors each contribute a magnitude over dimension two.
+Q76-Q80	TRACE	L Q76–80	Keep phase units, the absolute projection and the logarithm separate. Quartic term in −log cos is 1/(2·(2!)²)−1/4!. Only a small-phase expansion.
+Q81-Q84	FORM	L Q81–84	Record the phase branch and seam sign. Divide the phase by the active chain frequency before taking the clock modulo its period.
+Q85-Q86	TRACE	Q48, L Q85–86	Remove the uniform vertex direction. The negative gradient divided by four solves the declared mean-zero continuity equation.
+Q87-Q94	FORM	L Q87–94	Keep each signed dot product and each separate record norm. Cosines and log norm ratios require nonzero records. The doubled inner product uses the sum of the two squared lengths.
+Q95-Q98	FORM	L Q95–98	Retain the entire double covariance sum over M² and the three component directions in the isotropic mean. Inversion requires a nonsingular metric or stated restricted domain.
+Q99-Q100	CONDITIONAL	Block, L Q99–100	For volume variance scaling use M contributions over M². Boundary variance instead uses order L² contributions over (6L³)². RMS takes the positive square root.
+Q101	FORM	L Q101	Inverse context covariance on its stated domain. No substitution for a spatial metric.
+Q102-Q106	CONDITIONAL	Block	Equal opposite exchange cancels interior incidences. Degree four local variance and −one shared edge covariance. Relative RMS uses 12L² over 4(6L³)² inside the square root.
+Q107	COUNT	P §6	All nonempty proper subsets of five vertices by size. The listed four entries exclude a filled four-cell.
+Q108	TRACE	S5	Divide the three-sector pullback weight by the two-sector weight. Do not infer a clock or relative probability.
+Q109-Q111	TRACE	Line	Ten edges, six adjacent channels per edge. Subtract twice the identity from NᵀN for adjacency. Use the kernel eigenvalue to normalize the dissipator, with neighboring exchange covariance −1 over degree six.
+Q112-Q115	CONDITIONAL	Event, Fix, Gain	Project face-complement multiplicities to ker N. Fixed spectra differ from the full orientation average. Keep the orbit denominator and event half-difference. Loop scale remains unspecified.
+Q116-Q120	CONDITIONAL	Jump, Rate, Q109	Uniform ten-edge null, six possible destinations and a chosen unit jump scale. Keep increment variance, damping and mobility separate.
+Q121-Q124	CONDITIONAL	Jump, Retire	A symplectic coordinate scaling gives a block match only with an extra Hamiltonian assumption. Geometry alone does not transfer the frequency to the event system.
+Q125-Q126	TRACE	Q119, Dyad	Correlation interval is the reciprocal decay parameter under the declared null. The centered simplex norm is a different calculation.
+Q127	CONDITIONAL	S5, L Q127	Inverse of the three-sector squared norm factor needs the stated attachment isometry. No independent amplitude inference.
+Q128-Q129	CONDITIONAL	Rate, Gain, Jump	An inverse mobility divided by stiffness requires the overdamped model. Event matching constrains a product of two factors. No universal loop scalar.
+Q130-Q135	CONDITIONAL	Kahler, Retire, Q11–12	Keep the two-block lift, ratio and positive square-root branch. Frequency inheritance is retired. The causal event frequency stays open even when the conditional algebra agrees.
+Q136-Q139	OPEN	Site86 G05 Q136–139	Keep additive history receipts distinct from endpoints, raw representation division and calibrated action. An internal generator convention supplies no dimensional scale.
+Q140-Q149	FORM	L Q140–149, Fix, Gain	Trace uses the representation dimension. Distinguish whitened record, microscopic defect and breathing stock. Neither isospectrality nor the event-to-average ratio selects a coarse dynamical map.
+Q150-Q160	FORM	L Q150–160	Local sums and signed boundary terms are bookkeeping. Keep source and sink residuals separate. Constitutive functions and recursive ingress still require laws.
+Q161-Q164	CONDITIONAL	Slot, L Q161–164	Separate four face attempts from three graph neighbors in K4. One is a slot process and the other a graph diffusion. Check edge orientation and nonzero inverse stock denominators.
+Q165-Q168	FORM	L Q165–168	Zero or one gates preserve fixed skew pair cancellation when both directions are gated together. Gate-change work, topology changes and open-system terms need separate accounting.
+Q169-Q170	TRACE	P §§4–5, A	Use each nonempty simplex once. On an incidence cut the two directed stock terms carry opposite signs.
+Q171-Q173	AMENDED	A, addendum §3	For A=D−Dᵀ and current from lower to higher degree use B_flow=−D. Earlier opposite generator signs require an explicit state or parameter map.
+Q174-Q176	COUNT	P §6, L, addendum §3	Full integer skew generator and grade-by-grade Laplacian nullities. Incommensurate positive roots block a whole-operator period. Single-mode records can recur.
+Q177-Q179	TRACE	L Q177–179	Each simplex has n₃ incident top cells. Equal shares sum to n₃/n₃. Keep each endpoint weight difference on a signed current, including shared triangles.
+G01-G02	HISTORY	Old §7	R10a calibrated quantities. Equating the two action expressions checks arithmetic only. No revalidation of the simulation or physical units.
+G03-G04	HISTORY	Old §7	Separate Gauss–Bonnet ancestry from a numerical control threshold. The latter is a protocol setting.
+G05-G06	OPEN	Site86 G05 G06 O12–14	Freeze universal endpoint scalar and bare reciprocal notation. Use η_A=A₀/ℏ as the directional convention. Absolute calibration open.
+G07-G08	CONDITIONAL	Site86 G05 Q35 Q137–138	Dividing raw trace by representation dimension is normalization only. The direct packet action identification remains rejected.
+B01-B03	HISTORY	Old §7	Legacy coupling routes contain imported normalizations. B02 retains (3·43)/(4·4·7·π²) on the stated historical route. No gauge promotion.
+B04-B06	HISTORY	Old §7	Preserve the exposed fit and the distinct symbolic power candidate. Do not replace the fitted digits by an exact radical. Exponent selection open.
+H01-H05	HISTORY	Old §7	Depth, boundary factor and IFS normalizations remain branch-specific. Repeated inverse deficits and the tuned correction do not establish a hierarchy.
+O01-O05	INPUT	Old §7	Use the active count over declared nonzero capacity. The update, leakage, jitter, tolerances and context need versioned protocol inputs.
+O06-O08	OPEN	L O06–08	Measure, transport map and numerical response functions are unresolved. Do not fill them by matching downstream data.
+L01 X01-X02	HISTORY	Old §7	The reciprocal squeeze, hand-selected exponential multiplier and fitted orbital values stay in separate source categories.
