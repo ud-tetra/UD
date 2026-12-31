@@ -1,0 +1,100 @@
+{
+  "capture_id": "20261231T011315Z-codex-clocks05-8fc55a835f15",
+  "title": "Observer clocks and the return test",
+  "version": "0.5",
+  "captured_at_utc": "2026-12-31T01:26:27.765663+00:00",
+  "source_revision": "f1d8bbe2383976518e3f091ea9db9351fa23c1bb",
+  "physical_promotion": 0,
+  "status": "CONSTRUCTOR_CHECKED_DEVELOPMENT_NO_REGISTRY_ENTRY",
+  "provenance": "Paper I v1.1.1, sink-reversal journal draft v0.3.2, Shared Signals v0.4, signed transition sector v0.1 and UD-INT-001. Pinned inputs and sections in sources.json and manuscript section 7.",
+  "verification": "clock.py --check, verify.py --check, bench.py --check and negative tests. Constructed initial data, theoretical predictions and synthetic circuit records only. Same constructor. No physical acquisition.",
+  "supersedes": [],
+  "relation": "Development addendum. Preserves native commit semantics and previous common-instant test. Adds an observed return criterion.",
+  "files": [
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/BENCH.md",
+      "sha256": "ccf7983c231528b463eb6aa6a99b1aae953b79626ae391bd0ba4bf1c2d205e84",
+      "size_bytes": 10633
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/README.md",
+      "sha256": "78d92e0f909b3a024be9d6ec663b8f8f45401a1608733d3147668d70173dc792",
+      "size_bytes": 4660
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/SHA256SUMS",
+      "sha256": "958b105d0be435f3f511d17425e836bad1d3a93cf633e6b84f0d83110d019eec",
+      "size_bytes": 1263
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/UD_Observer_Clocks_and_Return_Test_v0.5.md",
+      "sha256": "883cc42d44c448d26fdb1c3f8e9b06e8682c68bfe324669d8051e87f875976b7",
+      "size_bytes": 24663
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/bench.json",
+      "sha256": "dc3763cb1ef0cb39b4c223d30f06a360ac9533994f8538a34b17a12986a7a7c9",
+      "size_bytes": 8104
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/bench.py",
+      "sha256": "c14615ac2ace62aa96bba63d9127561432e7cb4cd93bed391f7d78969a62a66e",
+      "size_bytes": 7983
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/chain.cir",
+      "sha256": "5b5ec049a4cd5b6268fcbf52935cbfd1999b79b14d4b1ab6275d0c0205ca7a77",
+      "size_bytes": 790
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/claims.csv",
+      "sha256": "5fa3e19ab28b1d2ee8bb950a9493b2b9f0367e0e21cb782dfd33a8fb8c77d1a4",
+      "size_bytes": 2738
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/clock.json",
+      "sha256": "95a822b1479695dc11dc0675fdd841f1fb767a3c6bbc3c18749e1af438293d12",
+      "size_bytes": 2415
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/clock.py",
+      "sha256": "b2491c703b519915f2d40fdbcfb514852454c3c81f69961e05e845e1b1741a5b",
+      "size_bytes": 5898
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/coupled.cir",
+      "sha256": "4f4f0abd0eed5bb027ea3c7c0b7098077cf7f7c0cf7b3a4c90887f89ed1cec9b",
+      "size_bytes": 400
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/disconnected.cir",
+      "sha256": "8397db13cf3d35fbab1561a784155b2813788f18480738a38643bf79613a6708",
+      "size_bytes": 348
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/hold.cir",
+      "sha256": "da2d963f7735cac9696577fe2d641b751c95103360c17cfccf898f924dd3fa74",
+      "size_bytes": 340
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/score.py",
+      "sha256": "f425c21e39e052afa16f52ee1dfb65bb02b9cab6d46ee1ccfb8a498c391bb076",
+      "size_bytes": 6485
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/sources.json",
+      "sha256": "cc483f5440c333dd1b7457267b3129d9f642f9db591919e2ea60217905be855a",
+      "size_bytes": 2778
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/symbolic.json",
+      "sha256": "5bb3aaee4298f4e362434c14bf5771e17c40ec3282468ec12e517d33d6a73cf4",
+      "size_bytes": 1257
+    },
+    {
+      "path": "captures/20261231T011315Z-codex-clocks05-8fc55a835f15/verify.py",
+      "sha256": "cf3d654802b7d9538e5d1f3a86042e70fceae8592d5ba1913034e58b64339aca",
+      "size_bytes": 5097
+    }
+  ]
+}
