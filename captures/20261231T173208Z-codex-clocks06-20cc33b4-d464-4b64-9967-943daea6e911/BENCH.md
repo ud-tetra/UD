@@ -1,0 +1,47 @@
+# Which path carries energy? · Protocol v0.6
+
+**CANDIDATE · Development, CRL-2a ceiling. Physical Promotion = 0.** Analytic targets and the choice of a half frequency are deliberate. This is a constructed contrast. No held-out evidence or independent preregistration. Protocol written before the numerical circuit sweep. Compare the derivation in §5 of the addendum with v0.5 §5.1–5.3. The initial condition is new.
+
+## 1. Physical question and control
+
+Does a nominally balanced two-path device deliver energy to an initially empty receiver when one existing path is slowed, while two independent tanks remain quiet there? Test both directions, both signs and both paths. The bench identifies the response of this apparatus only. A second apparatus with a mixer on its inputs and outputs could reproduce it. Attribution to a specific internal path requires metering that path and verifying the physical cut.
+
+Work on isolated, low-energy bench circuits. No utility grid, human subject or biological channel. Use positive reference L, C and V* in henries, farads and volts. T0 = sqrt(LC) seconds, I* = V* sqrt(C/L) amperes, E* = C V*² joules. The ideal example uses 10 mH, 1 µF, 10 mV, giving 100 µs, 0.1 mA and 100 pJ. Record independently characterized scales for hardware. These are engineering choices. The ideal simulation supplies no construction or instrument qualification.
+
+Two capacitors 3C and 2C connect A and B respectively to reference. All inductors start at zero current. Precharge exactly one capacitor to k V*, k = ±1, the other to zero. Remove the preparation circuit before free evolution. Initial energy E0 = 3E*/2 for A or 2E*/2 for B. Select the branch values **before charging**, with no connection changes during the record.
+
+| Family | First current j | Second current m |
+|---|---|---|
+| Two paths | A to B through L/(6α²) | Through L/β² to reference, driven by series-aiding ideal secondaries at 3 VA + 2 VB |
+| Separate tanks | A to reference through L/(15α²) | B to reference through L/(10β²) |
+
+Use two separate ideal transformers with primary to secondary turns 1 to 3 and 1 to 2, primary dots at A and B, both primaries returning to reference. Connect the secondaries in series so positive m draws 3m and 2m from the primaries in the two-path device. The netlist uses power-balanced controlled sources as the mathematical transformer model. Their power cancellation is exact in that model. Hardware must independently bound transformer magnetizing energy, mutual pickup, parasitics and any power from active elements or shared returns. A powered emulator with unmetered supplies is ineligible for the energy conclusion. Current sensors must measure real currents independently of voltage differentiation.
+
+| Setting | α | β | Expected two-path receiver voltage / (k V*) at the cut, A launch | B launch |
+|---|---:|---:|---:|---:|
+| Balanced | 1 | 1 | 0 | 0 |
+| Slow sum | 1 | 1/2 | −6/5 | −4/5 |
+| Slow difference | 1/2 | 1 | +6/5 | +4/5 |
+| Slow both | 1/2 | 1/2 | 0 | 0 |
+
+At balance, a single-port kick cannot travel to the other capacitor. Both unbalanced settings predict 24/25 of the initial energy at the other capacitor. Independent tanks predict zero there under every setting, including any purely local changes that keep a quiet, isolated receiver passive. The independent-tank intervention is a sham change to a local shunt. It does not claim a unique physical identification of the two devices' internal coordinates.
+
+## 2. Acquisition and custody
+
+A block has 2 families × 4 settings × 2 launch sides × 2 polarities = 32 records. Give every record a different random ID. Randomize and seal the assignment and configuration key before acquisition. Reveal only family, donor and sign to the scoring stage. Record both voltages and the two currents simultaneously from release through T = 2π T0/√5. Use 257 fixed samples at l T/256, l from 0 to 256 inclusive, plus separate pre-trigger and full-band raw captures. Preserve actual times, independent release marker, switch history, source separation, reference monitor, channel delays and evidence of initial conditions in the raw archive. Correct any instrument delay only by frozen independent calibration. Include residual timing errors in the uncertainty. Never shift to the best observed peak. No post-target component fits.
+
+A separate reviewer and custodian should lock the design, fixture identity, repetition count, file hashes, controller algorithm, key, calibration, admissible timing and exclusion rules before any held-out runs. Withhold the key until all candidate fits and failures have been timestamped. Independent physical reviews must assess custody and the energy cut. Synthetic labels and software checks cannot provide that review. Repeats must use fresh preparations, and every qualified record counts. A missing ID, duplicated record, nonfinite sample, clipping, uncertain launch, uncontrolled source or unqualified calibration makes the block inconclusive. A qualifying mismatch fails it. Keep all failures. A failed qualified block cannot be rescued by reclassifying a trial after unblinding.
+
+## 3. Fixed scoring and uncertainty
+
+Use the independent reference scales to divide the voltages by k V*, the currents by k I*, time by T0, and work by E0. For each family, side and sign compare all four channels at all 257 sample times to the no-fit solution in §5. A setting matches when its maximum per-channel absolute voltage error is at most 1/32 and its maximum current error is at most 1/16. Require a unique match for each two-path trace and the correct setting on reveal. For a quiet tank, the unexcited branch frequency is unobservable. Keep the complete set of compatible settings and require it to contain the key. Unique recovery of that label is expressly forbidden. The tank receiver must stay within 1/32 throughout.
+
+Use normalized voltage p at A, q at B and normalized currents j and m. For the two-path circuit integrate q j and −2 q m when B receives, or −p j and −3 p m when A receives, with the composite trapezoid in s. Divide by E0/E*. Store the two signed work fractions separately. For unbalanced settings compare these with (32/25, −8/25) when the sum slows, or (−8/25, 32/25) when the difference slows, each within 1/8. The two balanced settings require both within 1/8 of zero. Require the sum within 1/16 of the change in measured receiver-capacitor energy fraction. Require stored energy including both inductors within 1/16 of the initial reference throughout each record. The whole-waveform and energy tests are conjunctive. The code uses nominal capacitance factors for the fixed score. For physical inference separately compute conservative true energy and flux intervals using independent actual component data.
+
+For either singly slowed setting require nominal measured endpoint receiver fraction at least 7/8. In the two balanced settings and tank controls require at most 1/64. For physical attribution, independent metrology must bound the error of the inferred endpoint fraction relative to actual initial donor energy by 1/16, and total possible contributions from non-donor initial storage, interference and outside sources over the run by another 1/16 of that energy. Then at least 7/8 − 1/16 − 1/16 = 3/4 of the initial donor energy is certified at the receiver by passive energy accounting. Require a total uncertainty of at most 1/16 in each signed work fraction, including quadrature, instrument error and normalization. Check signs against the predicted positive and negative work. Unmodeled loss must be independently bounded and included in the balance. Without these certificates the energy inference is ineligible even when nominal curves agree.
+
+For a smooth normalized power product g on a uniform interval of length S the trapezoid error is bounded by S³ max|g''|/(12 × 256²). For the ideal two-path components S < 3, voltage magnitude ≤ 6/5, branch contribution to current magnitude ≤ 9/2 and angular speeds ≤ √5 in s. Absolute coefficient sums give max|g''| ≤ 4 × 5 × (6/5) × (9/2) = 108. This bound also covers the normalized work since E0/E* ≥ 1. For hardware provide an independent bandwidth and derivative bound or a validated higher-rate integration error. For simultaneous absolute errors eV and eI in a voltage and a branch contribution with independent magnitude bounds V, I, add S(I eV + V eI + eV eI) before normalizing. Include scale, tolerance, skew, drift and covariance conservatively. A nominal smooth bound alone is insufficient for the real waveform.
+
+## 4. Constructor checks fixed for this release
+
+Compare closed forms to numerical circuit solutions with two step ceilings T/512 and T/2048, and at the finer ceiling require maximum normalized channel error below 1/10000. Sensitivity panel on the two-path family uses both donors, positive polarity and all four settings. For each use one of five departures from ideal, common normalized series loss R T0/Lbranch of 1/200, 1/50 or 1/10, or opposing capacitance changes ±1/100 or ±1/20 (A high). Keep the nominal criterion. Report terminal-only successes and whole-record successes separately. Run negative controls for sign, wrong condition, isolated receiver, internal current, mid-record corruption, missing data and nonfinite values. This is an exploratory engineering panel. No frequency of success estimates a probability in nature. The software verifies numerical arrays and does not adjudicate physical evidence, custody or authorization.

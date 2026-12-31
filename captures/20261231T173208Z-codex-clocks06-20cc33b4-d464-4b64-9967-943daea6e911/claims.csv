@@ -1,0 +1,16 @@
+id,status,action,claim,scope,dependencies,evidence,reopening_or_limit,origin,reviewer
+CC06-01,EXACT,AUTO_LOCK,Unique positive pure top readout,connected coherent unit tetrahedra with boundary,P L,§2 and clock_check.py,excitation and criterion required,constructor,open
+CC06-02,NO-GO,AUTO_FREEZE,Universal excitation or attraction by conservative flow,absent mode and conserved modal stocks,CC06-01,§2.2 silent pair,new dynamics or source,constructor,open
+CC06-03,EXACT,AUTO_LOCK,Mean rate is sqrt of Rayleigh quotient divided by pi,uniform full-chain directions and sign detector,P L,§3.1 dyadic proof,ensemble has no physical identification,constructor,open
+CC06-04,EXACT,AUTO_LOCK,Strictly decreasing optimum with access,strict connected expansion and instantaneous linear rows,CC06-01 CC06-03,§3.2 variational proof,finite-history detection distinct,constructor,open
+CC06-05,NO-GO,AUTO_FREEZE,Distance alone fixes a rate ratio,four-cell path with arbitrary launches under one detector,O P,§3.3 two launches and clock.json,restrict preparations,constructor,open
+CC06-06,EXACT,AUTO_LOCK,Local joint intensity and small-lag onset,distinct cells and short bins,CC06-03,§4 Gaussian calculation and joint.py,noise and finite resolution open,constructor,open
+CC06-07,EXACT,AUTO_LOCK,Signed reversal product onset,oriented cells and matched sensor polarity,CC06-03,§4.2 angular difference identity,unknown orientation changes sign,constructor,open
+CC06-08,EXACT,AUTO_LOCK,63517 pair cases checked for leading matrix powers,enumerated panels,CC06-01,clock.json integer powers and BFS,no inference about other graph classes,constructor,open
+CC06-09,NO-GO,AUTO_FREEZE,Identification from only the balanced terminals,matched initial states and port currents,T O,§5.1 energy preserving conjugacy and packet.json,internal intervention changes assumptions,constructor,open
+CC06-10,EXACT,AUTO_LOCK,Maximum receiver share and parity criterion,reciprocal two-path sector and one capacitor charged,T O E,§5.2 and packet.json,no spontaneous switching claim,constructor,open
+CC06-11,EXACT,AUTO_LOCK,Opposing path works net 24/25,single-path half-frequency settings at the fixed cut,CC06-10,§5.3 exact symbolic integrals,no microscopic uniqueness,constructor,open
+CC06-12,NUMERICAL,CHECKED,Joint quadrature and radius sweeps,declared finite panel,CC06-04 CC06-06,clock.json joint.json,constructor numerical results only,constructor,open
+CC06-13,NUMERICAL,CHECKED,32 nominal matches and 20 of 40 stressed full passes,ngspice 44.2 and fixed comparator,CC06-10 CC06-11,circuit.json and BENCH.md,simulation only,constructor,open
+CC06-14,CANDIDATE,OPEN_GATED,Detect donor energy in receiver and path works,isolated metered fixture with independent calibration,CC06-10 CC06-11 E,BENCH.md §§1–4,adversarial review and held-out hardware,constructor,open
+CC06-15,OPEN,OPEN_GATED,Physical promotion 0 and native trigger unresolved,all proposed correspondences,L P T O,§6.1,new source or independent evidence,constructor,open
