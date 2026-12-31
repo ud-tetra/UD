@@ -12,6 +12,10 @@ See [UD-MISSION-002 v0.2 (authorized implementation)](docs/governance/UD-MISSION
 
 ---
 
+## Research boot
+
+Start with [BOOTLOADER.md](BOOTLOADER.md) and [UD-INT-001 v1.1](docs/governance/UD_Integer_and_Fraction_Provenance_v1.1.md). Keep the original integer expression and the reason for division in every exact result. Report numerical experiments separately. [Replay the examples](templates/integer_provenance_v1.1.json).
+
 ## Research archive and contributor navigation
 
 Collaborative research record and append-only artifact mirror.

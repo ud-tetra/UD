@@ -7,3 +7,7 @@ An artifact correction is a new capture referencing the prior version in `supers
 Run the integrity workflow. If main advanced, update your branch and repeat the checks; never resolve a conflict by discarding another contribution. Administrative configuration changes require review and an event explaining them.
 
 The repository currently contains a historical import, not a new scientific approval. Statements and audits inside snapshots retain their original scope and may have later amendments. Consult source versions and accepted governance before reuse.
+
+## Integer provenance
+
+Apply [UD-INT-001 v1.1](docs/governance/UD_Integer_and_Fraction_Provenance_v1.1.md) at first use and reuse. Preserve the original signed counts, normalization, equation, symbolic branches and provenance of the operations. Supply an exact replay or the relevant proof. If a simplification is necessary, retain its purpose and equivalence to its original expression separately. Include precision and error evidence for necessary numerical work.
