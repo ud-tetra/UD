@@ -1,0 +1,153 @@
+{
+  "protected_PB5": {
+    "radial_rank": 11,
+    "invariant_kernel": 21,
+    "forbidden_edges_per_cell": 5,
+    "rank_dc": 1,
+    "rank_2": 4,
+    "rank_7": 0,
+    "rank_each_compound": 8
+  },
+  "two_cell": {
+    "f_vector": [
+      5,
+      9,
+      7,
+      2
+    ],
+    "chi": "z*(z - 5)**14*(z - 3)**8",
+    "spectra": [
+      {
+        "squared_frequency": "0",
+        "rank": 1,
+        "active_total": 5,
+        "active_on_one_cell": 4
+      },
+      {
+        "squared_frequency": "3",
+        "rank": 8,
+        "active_total": 16,
+        "active_on_one_cell": 8
+      },
+      {
+        "squared_frequency": "5",
+        "rank": 14,
+        "active_total": 23,
+        "active_on_one_cell": 15
+      }
+    ],
+    "witness": {
+      "norm2": 50,
+      "all_incidences": 47,
+      "changed_signed": 6,
+      "changed_magnitudes": 6,
+      "cell0": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "cell0_changes": {
+        "v3-e03": [
+          8,
+          4
+        ],
+        "v3-e13": [
+          8,
+          4
+        ],
+        "v3-e23": [
+          8,
+          4
+        ]
+      }
+    }
+  },
+  "PB5": {
+    "f_vector": [
+      7,
+      16,
+      15,
+      5
+    ],
+    "chi": "z*(z - 7)**6*(z - 2)**4*(z**2 - 9*z + 19)**16",
+    "spectra": [
+      {
+        "squared_frequency": "0",
+        "rank": 1,
+        "active_total": 7,
+        "active_on_one_cell": 4
+      },
+      {
+        "squared_frequency": "2",
+        "rank": 4,
+        "active_total": 20,
+        "active_on_one_cell": 4
+      },
+      {
+        "squared_frequency": "9/2 - sqrt(5)/2",
+        "rank": 16,
+        "active_total": 40,
+        "active_on_one_cell": 12
+      },
+      {
+        "squared_frequency": "sqrt(5)/2 + 9/2",
+        "rank": 16,
+        "active_total": 40,
+        "active_on_one_cell": 12
+      },
+      {
+        "squared_frequency": "7",
+        "rank": 6,
+        "active_total": 23,
+        "active_on_one_cell": 11
+      }
+    ],
+    "witness": {
+      "norm2": 106,
+      "all_incidences": 97,
+      "changed_signed": 40,
+      "changed_magnitudes": 0,
+      "cell0": [
+        0,
+        1,
+        5,
+        6
+      ],
+      "cell0_changes": {
+        "v0-e01": [
+          4,
+          -4
+        ],
+        "v1-e01": [
+          -4,
+          4
+        ],
+        "e02-f012": [
+          -2,
+          2
+        ],
+        "e12-f012": [
+          2,
+          -2
+        ],
+        "e03-f013": [
+          -2,
+          2
+        ],
+        "e13-f013": [
+          2,
+          -2
+        ],
+        "f023-t0123": [
+          -2,
+          2
+        ],
+        "f123-t0123": [
+          2,
+          -2
+        ]
+      }
+    }
+  }
+}
